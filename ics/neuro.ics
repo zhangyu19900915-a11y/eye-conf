@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yixuejinxingshi//eyeconf//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:眼科会议速查 · 神经眼科
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
+ 新于 2026-12-09
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:3fcvxn@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270324
+SUMMARY:NANOS 2027
+LOCATION:美国圣迭戈 · Sheraton San Diego
+DESCRIPTION:第53届北美神经眼科学会年会（NANOS 2027）\n官网
+ ：https://www.nanosweb.org/nanos-2027-san-diego/\n详情：http://meeting
+ .globalstar.org.cn/#c=3fcvxn\n—— 来自《医学进行时》眼科会
+ 议速查
+URL:https://www.nanosweb.org/nanos-2027-san-diego/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1tp2slb@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:第65届日本神经眼科学会年会
+LOCATION:日本神户 · 神户国际会议场
+DESCRIPTION:第65届日本神经眼科学会年会\n详情：http://meeting
+ .globalstar.org.cn/#c=1tp2slb\n—— 来自《医学进行时》眼科会
+ 议速查
+URL:http://meeting.globalstar.org.cn/#c=1tp2slb
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

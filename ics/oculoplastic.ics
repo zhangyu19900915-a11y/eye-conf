@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yixuejinxingshi//eyeconf//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:眼科会议速查 · 眼眶·眼整形
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
+ 新于 2026-12-09
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pg2pk5@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:World Oculoplastic 2027
+LOCATION:中国北京
+DESCRIPTION:2027世界眼整形大会\n首次在中国举办，爱尔眼科
+ 承办；据2026年10月31日倒计时160天启动仪式的媒体报道，
+ 待官方通知确认\n详情：http://meeting.globalstar.org.cn/#c=pg2pk5
+ \n—— 来自《医学进行时》眼科会议速查
+URL:http://meeting.globalstar.org.cn/#c=pg2pk5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1gutcvy@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270524
+SUMMARY:ASOPRS Spring 2027
+LOCATION:美国查尔斯顿 · Charleston Place
+DESCRIPTION:美国眼整形与重建外科学会春季会议（ASOPRS 2027 
+ Spring Meeting）\n仅限会员参加\n官网：https://www.asoprs.org/fut
+ ure-and-past-symposia\n详情：http://meeting.globalstar.org.cn/#c=1gutcv
+ y\n—— 来自《医学进行时》眼科会议速查
+URL:https://www.asoprs.org/future-and-past-symposia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gs64xf@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271113
+SUMMARY:ASOPRS Fall 2027
+LOCATION:美国拉斯维加斯 · Caesars
+DESCRIPTION:美国眼整形与重建外科学会秋季学术会议（ASOPRS
+  2027 Fall Scientific Symposium）\nAAO 2027 年会前举办\n官网：htt
+ ps://www.asoprs.org/future-and-past-symposia\n详情：http://meeting.glob
+ alstar.org.cn/#c=gs64xf\n—— 来自《医学进行时》眼科会议速
+ 查
+URL:https://www.asoprs.org/future-and-past-symposia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
