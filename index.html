@@ -216,6 +216,11 @@ footer{margin-top:24px;font-size:11.5px;color:var(--muted);line-height:1.9;borde
 .subgo span{background:linear-gradient(135deg,#e08600,#f5a623)}
 .subhow{font-size:11.5px;color:#475569;line-height:1.75;border-top:1px solid rgba(22,90,180,.08);padding-top:8px}
 #sheetBody{max-height:88vh;overflow-y:auto}
+.tbd{border-radius:18px;padding:12px 15px;margin:14px 0 6px}
+.tbd summary{font-size:14px;font-weight:700;color:var(--gold-d);cursor:pointer}
+.tbd .tbdn{font-size:11.5px;color:var(--muted);margin:6px 0 4px}
+.tbd .tbdr{padding:7px 0;border-top:1px solid rgba(22,90,180,.08);font-size:13px;line-height:1.5}
+.tbd .tbdr span{display:block;font-size:11.5px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -301,6 +306,8 @@ var CONFS=[
  {add:"2026-12-11",s:"2027-01-08",e:"2027-01-10",n:"第十七届大连国际眼科论坛暨东北内蒙四省区玻璃体视网膜疾病联盟会议",p:"辽宁大连",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
  {add:"2026-12-11",s:"2027-01-15",e:"2027-01-17",n:"2027冰城民族疑难眼病交流会",p:"黑龙江哈尔滨",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
  {add:"2026-12-11",s:"2027-03-05",e:"2027-03-06",n:"2027年老年保健协会眼保健专业委员会年会",p:"中国天津",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
+ {add:"2026-12-19",s:"2027-04-23",e:"2027-04-25",n:"第十一届临床眼科大会暨中国非公立医疗机构协会眼科专业委员会年会",p:"中国上海",u:"",cn:1,note:"据 Eye Show「2027国内外眼科会议」汇总，待官方通知确认"},
+ {add:"2026-12-19",s:"2027-06-06",e:"2027-06-06",n:"2027年全国爱眼日活动",p:"中国（地点待定）",u:"",cn:1,note:"6月6日为全国爱眼日；据 Eye Show「2027国内外眼科会议」汇总，待官方通知确认"},
  {add:"2026-12-11",s:"2027-03-11",e:"2027-03-14",n:"2027年西部国际近视防控与视觉健康学术会议",p:"四川成都",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
  {add:"2026-12-11",s:"2027-04-08",e:"2027-04-10",a:"World Oculoplastic 2027",n:"2027世界眼整形大会",p:"中国北京",u:"",cn:1,note:"首次在中国举办，爱尔眼科承办；据2026年10月31日倒计时160天启动仪式的媒体报道，待官方通知确认"},
  {add:"2026-12-11",s:"2027-04-15",e:"2027-04-17",a:"Bright China 2027",n:"Bright China 2027 明眸中国近视防控大会暨国际近视研讨会",p:"江苏无锡",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
@@ -316,7 +323,7 @@ var CONFS=[
  {add:"2026-12-11",s:"2027-10-22",e:"2027-10-23",n:"天津市2027年眼科学学术年会",p:"中国天津",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
  {add:"2026-12-11",s:"2027-11-04",e:"2027-11-06",a:"EVER 2027",n:"第30届欧洲视觉与眼科研究协会大会（EVER 2027）",p:"希腊雅典",u:"",g:"EVER 2027 European Association for Vision and Eye Research congress",note:"据《中国眼科报》汇总；另见雅典 Megaron 11月4–6日的无名称日历条目，待官网确认"},
  {add:"2026-12-11",s:"2027-11-26",e:"2027-11-28",n:"2027北京医学会眼科学分会学术会议暨第十三届同仁眼科新技术研讨会",p:"中国北京",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
- {add:"2026-12-11",s:"2027-12-03",e:"2027-12-05",a:"APVRS 2027",n:"第20届亚太玻璃体视网膜学会大会（APVRS 2027）",p:"马来西亚吉隆坡",u:"",g:"APVRS 2027 Kuala Lumpur Asia Pacific Vitreo-Retina Society congress",note:"据《中国眼科报》汇总，其他来源未查到；大会主席为马来西亚 Mano Shunmugam，待官网确认"},
+ {add:"2026-12-11",s:"2027-12-03",e:"2027-12-05",a:"APVRS 2027",n:"第20届亚太玻璃体视网膜学会大会（APVRS 2027）",p:"马来西亚吉隆坡",u:"",g:"APVRS 2027 Kuala Lumpur Asia Pacific Vitreo-Retina Society congress",note:"《中国眼科报》与 Eye Show 汇总均作此日期，官网待确认；大会主席为马来西亚 Mano Shunmugam"},
  {add:"2026-12-11",s:"2027-12-09",e:"2027-12-12",n:"西湖国际眼健康学术大会",p:"浙江杭州",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
  {add:"2026-12-11",s:"2027-12-25",e:"2027-12-25",n:"天津医科大学总医院第十一届眼科GX峰会",p:"中国天津",u:"",cn:1,note:"日期据《中国眼科报》2027会议汇总，待官方通知确认"},
  {s:"2027-05-02",e:"2027-05-06",a:"ARVO 2027",n:"美国视觉与眼科研究协会年会（ARVO 2027）",p:"美国圣迭戈",u:"https://www.arvo.org/annual-meeting",core:1,
@@ -349,7 +356,7 @@ var CONFS=[
  {s:"2027-11-11",e:"2027-11-12",a:"ASOPRS Fall 2027",n:"美国眼整形与重建外科学会秋季学术会议（ASOPRS 2027 Fall Scientific Symposium）",p:"美国拉斯维加斯 · Caesars",u:"https://www.asoprs.org/future-and-past-symposia",note:"AAO 2027 年会前举办"},
  {s:"2027-11-18",e:"2027-11-20",n:"第65届日本神经眼科学会年会",p:"日本神户 · 神户国际会议场",u:"",g:"第65回日本神経眼科学会総会 2027"},
  {s:"2027-11-10",e:"2027-11-13",a:"Academy 2027",n:"美国视光学学会年会（Academy 2027 / AAOPT）",p:"美国圣安东尼奥",u:"https://aaopt.org/meetings/future-meetings/"},
- {s:"2027-11-13",e:"2027-11-15",a:"AAO 2027",n:"美国眼科学会年会（AAO 2027）",p:"美国拉斯维加斯 · Venetian",u:"https://www.aao.org/annual-meeting/past-and-future-meetings",core:1,note:"Subspecialty Day：11月12–13日"}
+ {s:"2027-11-12",e:"2027-11-15",a:"AAO 2027",n:"美国眼科学会年会（AAO 2027）",p:"美国拉斯维加斯 · Venetian",u:"https://www.aao.org/annual-meeting/past-and-future-meetings",core:1,note:"Subspecialty Day：11月12–13日；官网与 Eye Show 汇总均写作11月12–15日"}
 ];
 
 var FILTERS=["即将召开","📮 截止节点","☆ 我的收藏","🗓 我的行程","🔥 我常看的","全部","⭐ 重点","国内会议","✍️ 可投稿"];
@@ -706,6 +713,25 @@ function calHTML(list){
  return {html:h,n:inList.length};
 }
 
+/* 时间待定的会议：来自公开汇总，日期未公布，不进日历和倒计时 */
+var TBD=[
+ {n:"中华医学会第三十一次眼科学术大会（CCOS 2027）",p:"待官方公布",m:"9月（待公布）"},
+ {n:"2027年北京同仁医师会眼科专科医师分会年会",p:"中国 · 待定"},
+ {n:"中华预防医学会第十次公共卫生眼科学术会议",p:"中国 · 待定"},
+ {n:"2027年第三届北京整合医学学会眼科分会年会",p:"中国 · 待定"},
+ {n:"第三届博德视觉健康大会、第十九届上海交大眼科会议、第六届亚太眼肿瘤病理学术会议",p:"中国 · 待定"},
+ {n:"第四届香山近视科学研究与防控技术学术交流会",p:"中国 · 待定"},
+ {n:"2027年中国医疗保健国际交流促进会眼科学分会第九届年会",p:"中国 · 待定"},
+ {n:"2027年海峡两岸医药卫生交流协会眼科学专业委员会第十五届PCV会议暨黄斑病年会",p:"中国 · 哈尔滨"},
+ {n:"2027年北京预防医学会公共卫生眼科学专业委员会年会",p:"中国 · 待定"}
+];
+function tbdHTML(q){
+ if(state.d.length||state.r.length||["即将召开","全部","国内会议"].indexOf(state.f)<0)return "";
+ var l=TBD.filter(function(t){return !q||(t.n+t.p).toLowerCase().indexOf(q)>=0;});if(!l.length)return "";
+ return '<details class="tbd glass"'+(q?' open':'')+'><summary>🕓 时间待定的会议（'+l.length+'）</summary><div class="tbdn">日期尚未公布，公布后移入上方列表；来源：Eye Show「2027国内外眼科会议」汇总。</div>'
+  +l.map(function(t){return '<div class="tbdr"><b>'+t.n+'</b><span>'+(t.m?t.m+" · ":"")+t.p+'</span></div>';}).join("")+'</details>';
+}
+
 /* ---------- 订阅日历 ---------- */
 var subKey="core";
 function subUrl(k){return SITE_URL+"/ics/"+k+".ics";}
@@ -892,6 +918,7 @@ function render(){
    if(sub){var sd=subDl(c);h+='<div class="caldl" style="background:rgba(254,243,199,.7);color:#92400e" onclick="jump('+CONFS.indexOf(c)+')">✍️ '+md(sd.d)+' · '+sd.t+'</div>';}
    else if(k!==lm){h+='<div class="month">'+k+'</div>';lm=k;}h+=card(c);});
   box.innerHTML=h;}
+ box.innerHTML+=tbdHTML(q);
  var fut=CONFS.map(function(c){return st(c);}).filter(function(x){return x.k==="future";});
  stats.textContent="显示 "+list.length+" 场"+(state.d.length?"（"+state.d.join("、")+"）":"")+(state.r.length?"（"+state.r.join("、")+"）":"")+" · 共收录 "+CONFS.length+" 场，其中未开幕 "+fut.length+" 场";
 }

@@ -556,6 +556,21 @@ URL:http://www.cornea.com.cn/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:m678uu@meeting.globalstar.org.cn
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:第十一届临床眼科大会暨中国非公立医疗机构协会
+ 眼科专业委员会年会
+LOCATION:中国上海
+DESCRIPTION:第十一届临床眼科大会暨中国非公立医疗机构协
+ 会眼科专业委员会年会\n据 Eye Show「2027国内外眼科会议
+ 」汇总，待官方通知确认\n详情：http://meeting.globalstar.org.
+ cn/#c=m678uu\n—— 来自《医学进行时》2027会议查询
+URL:http://meeting.globalstar.org.cn/#c=m678uu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1ocx3yr@meeting.globalstar.org.cn
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270423
@@ -707,6 +722,20 @@ DESCRIPTION:第二届天津五大道国际眼科论坛暨天津医科大学
  ，待官方通知确认\n详情：http://meeting.globalstar.org.cn/#c=l7r
  o5k\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=l7ro5k
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a7krry@meeting.globalstar.org.cn
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:2027年全国爱眼日活动
+LOCATION:中国（地点待定）
+DESCRIPTION:2027年全国爱眼日活动\n6月6日为全国爱眼日；据 
+ Eye Show「2027国内外眼科会议」汇总，待官方通知确认\n详
+ 情：http://meeting.globalstar.org.cn/#c=1a7krry\n—— 来自《医学
+ 进行时》2027会议查询
+URL:http://meeting.globalstar.org.cn/#c=1a7krry
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1026,14 +1055,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bu2tbs@meeting.globalstar.org.cn
 DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20271113
+DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271116
 SUMMARY:AAO 2027
 LOCATION:美国拉斯维加斯 · Venetian
 DESCRIPTION:美国眼科学会年会（AAO 2027）\nSubspecialty Day：11
- 月12–13日\n官网：https://www.aao.org/annual-meeting/past-and-future
- -meetings\n详情：http://meeting.globalstar.org.cn/#c=bu2tbs\n—— 来
- 自《医学进行时》2027会议查询
+ 月12–13日；官网与 Eye Show 汇总均写作11月12–15日\n官网
+ ：https://www.aao.org/annual-meeting/past-and-future-meetings\n详情：h
+ ttp://meeting.globalstar.org.cn/#c=bu2tbs\n—— 来自《医学进行时
+ 》2027会议查询
 URL:https://www.aao.org/annual-meeting/past-and-future-meetings
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1073,8 +1103,8 @@ DTEND;VALUE=DATE:20271206
 SUMMARY:APVRS 2027
 LOCATION:马来西亚吉隆坡
 DESCRIPTION:第20届亚太玻璃体视网膜学会大会（APVRS 2027）\n
- 据《中国眼科报》汇总，其他来源未查到；大会主席为
- 马来西亚 Mano Shunmugam，待官网确认\n详情：http://meeting.glo
+ 《中国眼科报》与 Eye Show 汇总均作此日期，官网待确认
+ ；大会主席为马来西亚 Mano Shunmugam\n详情：http://meeting.glo
  balstar.org.cn/#c=tcgyby\n—— 来自《医学进行时》2027会议查
  询
 URL:http://meeting.globalstar.org.cn/#c=tcgyby

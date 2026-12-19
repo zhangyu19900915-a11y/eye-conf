@@ -216,14 +216,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bu2tbs@meeting.globalstar.org.cn
 DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20271113
+DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271116
 SUMMARY:AAO 2027
 LOCATION:美国拉斯维加斯 · Venetian
 DESCRIPTION:美国眼科学会年会（AAO 2027）\nSubspecialty Day：11
- 月12–13日\n官网：https://www.aao.org/annual-meeting/past-and-future
- -meetings\n详情：http://meeting.globalstar.org.cn/#c=bu2tbs\n—— 来
- 自《医学进行时》2027会议查询
+ 月12–13日；官网与 Eye Show 汇总均写作11月12–15日\n官网
+ ：https://www.aao.org/annual-meeting/past-and-future-meetings\n详情：h
+ ttp://meeting.globalstar.org.cn/#c=bu2tbs\n—— 来自《医学进行时
+ 》2027会议查询
 URL:https://www.aao.org/annual-meeting/past-and-future-meetings
 TRANSP:TRANSPARENT
 END:VEVENT

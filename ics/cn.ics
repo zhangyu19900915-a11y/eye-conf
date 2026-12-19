@@ -265,6 +265,21 @@ URL:http://www.cornea.com.cn/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:m678uu@meeting.globalstar.org.cn
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:第十一届临床眼科大会暨中国非公立医疗机构协会
+ 眼科专业委员会年会
+LOCATION:中国上海
+DESCRIPTION:第十一届临床眼科大会暨中国非公立医疗机构协
+ 会眼科专业委员会年会\n据 Eye Show「2027国内外眼科会议
+ 」汇总，待官方通知确认\n详情：http://meeting.globalstar.org.
+ cn/#c=m678uu\n—— 来自《医学进行时》2027会议查询
+URL:http://meeting.globalstar.org.cn/#c=m678uu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1ocx3yr@meeting.globalstar.org.cn
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270423
@@ -332,6 +347,20 @@ DESCRIPTION:第二届天津五大道国际眼科论坛暨天津医科大学
  ，待官方通知确认\n详情：http://meeting.globalstar.org.cn/#c=l7r
  o5k\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=l7ro5k
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a7krry@meeting.globalstar.org.cn
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:2027年全国爱眼日活动
+LOCATION:中国（地点待定）
+DESCRIPTION:2027年全国爱眼日活动\n6月6日为全国爱眼日；据 
+ Eye Show「2027国内外眼科会议」汇总，待官方通知确认\n详
+ 情：http://meeting.globalstar.org.cn/#c=1a7krry\n—— 来自《医学
+ 进行时》2027会议查询
+URL:http://meeting.globalstar.org.cn/#c=1a7krry
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
