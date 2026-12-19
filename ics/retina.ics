@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yixuejinxingshi//eyeconf//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:眼科会议速查 · 视网膜
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
+ 新于 2026-12-09
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pzh26x@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:第十七届大连国际眼科论坛暨东北内蒙四省区玻璃
+ 体视网膜疾病联盟会议
+LOCATION:辽宁大连
+DESCRIPTION:第十七届大连国际眼科论坛暨东北内蒙四省区玻
+ 璃体视网膜疾病联盟会议\n日期据《中国眼科报》2027会
+ 议汇总，待官方通知确认\n详情：http://meeting.globalstar.org.
+ cn/#c=pzh26x\n—— 来自《医学进行时》眼科会议速查
+URL:http://meeting.globalstar.org.cn/#c=pzh26x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ag9fid@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270123
+SUMMARY:Hawaiian Eye & Retina 2027
+LOCATION:美国夏威夷毛伊岛 · Grand Wailea
+DESCRIPTION:夏威夷眼科与视网膜大会（Hawaiian Eye & Retina 2027
+ ）\n会场另有第三方列为 Hilton Waikoloa Village，以官网为准
+ \n详情：http://meeting.globalstar.org.cn/#c=1ag9fid\n—— 来自《
+ 医学进行时》眼科会议速查
+URL:http://meeting.globalstar.org.cn/#c=1ag9fid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f0iuuw@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270228
+SUMMARY:EURETINA SFM 2027
+LOCATION:斯洛文尼亚卢布尔雅那
+DESCRIPTION:EURETINA 专题会议 2027：遗传性视网膜疾病（Special
+  Focus Meeting – Inherited Retinal Diseases）\n会场待官宣\n官网
+ ：https://euretina.org/sfm-2027/\n详情：http://meeting.globalstar.org.
+ cn/#c=1f0iuuw\n—— 来自《医学进行时》眼科会议速查
+URL:https://euretina.org/sfm-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1etv6vn@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Retina China 2027
+LOCATION:江苏无锡 · 无锡国际会议中心
+DESCRIPTION:第二十八届眼底病论坛暨国际视网膜研讨会（Ret
+ ina China 2027）\n投稿：投稿截止2027年2月28日\n官网：http://
+ www.cofds.com.cn\n详情：http://meeting.globalstar.org.cn/#c=1etv6vn\n
+ —— 来自《医学进行时》眼科会议速查
+URL:http://www.cofds.com.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1etv6vn-20270228-0@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:⏰ Retina China 2027 · 投稿截止
+DESCRIPTION:第二十八届眼底病论坛暨国际视网膜研讨会（Ret
+ ina China 2027）\n投稿截止\n详情：http://meeting.globalstar.org.cn
+ /#c=1etv6vn
+URL:http://meeting.globalstar.org.cn/#c=1etv6vn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Retina China 2027 投稿截止（3天后）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4r96cj@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:RWC 2027
+LOCATION:美国劳德代尔堡
+DESCRIPTION:第25届世界视网膜大会（Retina World Congress 2027）\n
+ 官网：https://retinaworldcongress.org/\n详情：http://meeting.globals
+ tar.org.cn/#c=4r96cj\n—— 来自《医学进行时》眼科会议速查
+URL:https://retinaworldcongress.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1bck2xs@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:Macula Society 2027
+LOCATION:法国戛纳 · Carlton Hotel
+DESCRIPTION:美国黄斑学会第50届年会（50周年）\n50周年纪念
+ 年会，回到首届国际会议举办地；名额有限，优先会员\n
+ 官网：https://www.maculasociety.org/\n详情：http://meeting.globalsta
+ r.org.cn/#c=1bck2xs\n—— 来自《医学进行时》眼科会议速查
+URL:https://www.maculasociety.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kxtyz2@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270801
+SUMMARY:ASRS 2027
+LOCATION:美国旧金山 · Moscone 中心
+DESCRIPTION:第45届美国视网膜专家学会年会（ASRS 2027）\n官
+ 网：https://www.asrs.org/annual-meeting\n详情：http://meeting.globals
+ tar.org.cn/#c=kxtyz2\n—— 来自《医学进行时》眼科会议速查
+URL:https://www.asrs.org/annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vsitv@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:EURETINA 2027
+LOCATION:丹麦哥本哈根 · Bella Center
+DESCRIPTION:第27届欧洲视网膜专家学会大会（EURETINA 2027）\n9
+ 月15日 EIS 创新专场\n官网：https://euretina.org/future-meetings/\
+ n详情：http://meeting.globalstar.org.cn/#c=vsitv\n—— 来自《医
+ 学进行时》眼科会议速查
+URL:https://euretina.org/future-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9h6wx8@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:Retina Society 2027
+LOCATION:美国波士顿 · Omni Boston Seaport
+DESCRIPTION:第60届美国视网膜学会年会（Retina Society 2027）\n
+ 官网：https://www.retinasociety.org/page/17/future-annual-meetings\n详
+ 情：http://meeting.globalstar.org.cn/#c=9h6wx8\n—— 来自《医学
+ 进行时》眼科会议速查
+URL:https://www.retinasociety.org/page/17/future-annual-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcgyby@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271206
+SUMMARY:APVRS 2027
+LOCATION:马来西亚吉隆坡
+DESCRIPTION:第20届亚太玻璃体视网膜学会大会（APVRS 2027）\n
+ 据《中国眼科报》汇总，其他来源未查到；大会主席为
+ 马来西亚 Mano Shunmugam，待官网确认\n详情：http://meeting.glo
+ balstar.org.cn/#c=tcgyby\n—— 来自《医学进行时》眼科会议
+ 速查
+URL:http://meeting.globalstar.org.cn/#c=tcgyby
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

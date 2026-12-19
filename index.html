@@ -180,6 +180,42 @@ footer{margin-top:24px;font-size:11.5px;color:var(--muted);line-height:1.9;borde
 #imgv .ivh{color:#fff;font-size:13.5px;margin-top:12px;text-align:center;line-height:1.7}
 #imgv .ivbtns{margin-top:12px;display:flex;gap:10px}
 #imgv .ivbtns a,#imgv .ivbtns span{font-size:14px;font-weight:600;color:#fff;border:1px solid rgba(255,255,255,.6);border-radius:12px;padding:8px 20px;text-decoration:none;cursor:pointer;background:rgba(255,255,255,.14)}
+
+/* 视图切换 / 月历 / 订阅 */
+.viewrow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 6px}
+.seg{display:inline-flex;padding:3px;border-radius:12px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);box-shadow:0 2px 8px rgba(22,90,180,.07)}
+.seg span{font-size:12.5px;padding:4px 14px;border-radius:9px;color:var(--muted);cursor:pointer;user-select:none}
+.seg span.on{background:linear-gradient(135deg,#0b5bd3,#1677ff 55%,#2aa8f0);color:#fff;font-weight:600}
+.subbtn{font-size:12px;color:#0b5bd3;border:1px solid rgba(255,255,255,.9);border-radius:10px;padding:5px 10px;cursor:pointer;background:rgba(255,255,255,.62);user-select:none;white-space:nowrap}
+.calbox{border-radius:20px;padding:12px 10px 8px;margin-bottom:6px}
+.calhd{display:flex;align-items:center;justify-content:space-between;padding:0 4px 8px}
+.calhd b{font-size:16px;color:var(--ink)}
+.calhd .nv{display:flex;gap:6px;align-items:center}
+.calhd .nv span{font-size:13px;color:#0b5bd3;border-radius:9px;padding:3px 11px;background:rgba(255,255,255,.7);cursor:pointer;user-select:none;border:1px solid rgba(255,255,255,.9)}
+.calgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.calgrid .wk{text-align:center;font-size:11.5px;color:var(--muted);padding:2px 0 4px}
+.calgrid .dd{min-height:50px;border-radius:11px;padding:4px 2px 3px;text-align:center;cursor:pointer;background:rgba(255,255,255,.4);border:1px solid transparent;user-select:none}
+.calgrid .dd.out{opacity:.35}
+.calgrid .dd .n{font-size:13px;color:var(--ink)}
+.calgrid .dd.td .n{display:inline-block;min-width:21px;border-radius:11px;background:var(--blue);color:#fff;font-weight:700}
+.calgrid .dd.sel{border-color:var(--blue);background:rgba(22,119,255,.12)}
+.calgrid .dd .dots{display:flex;justify-content:center;flex-wrap:wrap;gap:2px;margin-top:3px;min-height:7px}
+.calgrid .dd i{width:6px;height:6px;border-radius:50%;background:var(--blue);display:block}
+.calgrid .dd i.g{background:var(--gold)}.calgrid .dd i.r{background:var(--red)}
+.calgrid .dd em{font-style:normal;font-size:9.5px;color:var(--muted);line-height:6px}
+.calleg{font-size:11px;color:var(--muted);padding:8px 4px 2px;display:flex;gap:12px;flex-wrap:wrap}
+.calleg i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-right:4px}
+.calleg i.g{background:var(--gold)}.calleg i.r{background:var(--red)}
+.caldl{font-size:12.5px;padding:7px 12px;margin-bottom:6px;border-radius:12px;background:rgba(254,226,226,.6);color:#b91c1c;cursor:pointer}
+.subsel{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.subsel span{font-size:12px;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid rgba(22,90,180,.12);color:var(--muted);cursor:pointer}
+.subsel span.on{background:linear-gradient(135deg,#0b5bd3,#1677ff);color:#fff;border-color:transparent}
+.sublink{font-size:11.5px;color:#0b5bd3;word-break:break-all;background:rgba(255,255,255,.7);border-radius:10px;padding:8px 10px;margin-bottom:8px}
+.subgo{display:flex;gap:8px;margin-bottom:8px}
+.subgo a,.subgo span{flex:1;text-align:center;font-size:13.5px;font-weight:700;color:#fff;text-decoration:none;border-radius:12px;padding:10px 0;cursor:pointer;background:linear-gradient(135deg,#0b5bd3,#1677ff 55%,#2aa8f0)}
+.subgo span{background:linear-gradient(135deg,#e08600,#f5a623)}
+.subhow{font-size:11.5px;color:#475569;line-height:1.75;border-top:1px solid rgba(22,90,180,.08);padding-top:8px}
+#sheetBody{max-height:88vh;overflow-y:auto}
 </style>
 </head>
 <body>
@@ -201,6 +237,7 @@ footer{margin-top:24px;font-size:11.5px;color:var(--muted);line-height:1.9;borde
   <div class="chips dirs" id="dirs"></div>
   <div class="chips regs" id="regs"></div>
 </div>
+<div class="viewrow" id="viewrow"><div class="seg" id="seg"><span data-v="list" onclick="setView('list')">列表</span><span data-v="cal" onclick="setView('cal')">月历</span></div><span class="subbtn" onclick="openSub()">📅 订阅日历</span></div>
 <div id="stats"></div>
 <div id="list"></div>
 <div id="toast"></div>
@@ -208,7 +245,7 @@ footer{margin-top:24px;font-size:11.5px;color:var(--muted);line-height:1.9;borde
 <div id="sheet" onclick="if(event.target===this)closeContact()"><div id="sheetBody"></div></div>
 <footer>
   <div style="font-size:13px;color:#0b5bd3;font-weight:600;margin-bottom:9px;line-height:1.75">📋 本表由《医学进行时》收集整理 · 如有会议更新或信息纠错，欢迎联系微信 <span style="color:#c9820a;font-weight:700">15810865775</span></div>
-  说明：「距开幕 / 还剩 X 天」按你打开页面的当天自动计算，过期节点自动收起；⭐ 为重点会议（国际：APAO / ARVO / APVRS / EURETINA / AAO；国内：精选学术会议），顶部倒计时只统计国际会议。「🔥 我常看的」会记住你在本设备点开过的会议官网，把你最常看的自动排到前面——数据只存在你自己的浏览器里，不上传、不共享。每张卡片可「☆ 收藏」「📅 加入日历」（生成 .ics，含开幕前 7 天、截止前 3 天提醒；微信内需先点右上角在浏览器打开）和「📋 复制」会议信息转发到群里；「📮 截止节点」把所有待到的投稿/注册截止按日期汇总；下面两行可按亚专业方向（按会议名称自动归类，仅供参考）和城市或国家地区筛选，均可多选，手机上可左右滑动；「🗓 我的行程」把收藏的会议排成年度时间轴并提示时间冲突，可生成长图转发；主办会议卡片上的「🎫 参会海报」可填姓名生成专属海报（仅在本机生成，不上传）；近期新增的会议带「新增」标记。<br>
+  说明：「距开幕 / 还剩 X 天」按你打开页面的当天自动计算，过期节点自动收起；⭐ 为重点会议（国际：APAO / ARVO / APVRS / EURETINA / AAO；国内：精选学术会议），顶部倒计时只统计国际会议。「🔥 我常看的」会记住你在本设备点开过的会议官网，把你最常看的自动排到前面——数据只存在你自己的浏览器里，不上传、不共享。每张卡片可「☆ 收藏」「📅 加入日历」（生成 .ics，含开幕前 7 天、截止前 3 天提醒；微信内需先点右上角在浏览器打开）和「📋 复制」会议信息转发到群里；「📮 截止节点」把所有待到的投稿/注册截止按日期汇总；下面两行可按亚专业方向（按会议名称自动归类，仅供参考）和城市或国家地区筛选，均可多选，手机上可左右滑动；「🗓 我的行程」把收藏的会议排成年度时间轴并提示时间冲突，可生成长图转发；主办会议卡片上的「🎫 参会海报」可填姓名生成专属海报（仅在本机生成，不上传）；近期新增的会议带「新增」标记；「列表 / 月历」可切换月历视图，点日期看当天会议和节点；「✍️ 可投稿」列出仍可投稿的会议，按最近的投稿截止排序；「📅 订阅日历」可把会议日程订阅到手机日历，自动同步更新；「🗓 我的行程」可复制或导出为表格（CSV）。<br>
   国内会议日程整理自公开通知，部分会议据《中国眼科报》「2027年国内外主要眼科会议」汇总补充（卡片上已注明），多数没有独立官网，卡片上的「🔍 搜会议通知」会在公众号文章里检索该会议的正式通知；个别官网待核实的国际会议用「🔍 谷歌搜官网」；注册费为各官网当前公布价，货币与税费以官网结算为准。本表只保留未闭幕的会议，以 2027 年为主；CCOS、COA、Vision China 等国内 2027 会议尚未公布，公布后补充。一切以会议官方通知为准。<br>
   <span id="busuanzi_container_site_pv" style="display:none">📈 总访问 <b id="busuanzi_value_site_pv" style="color:#0b5bd3"></b> 次</span><span id="busuanzi_container_site_uv" style="display:none">　·　访客 <b id="busuanzi_value_site_uv" style="color:#0b5bd3"></b> 人</span>
 </footer>
@@ -315,7 +352,11 @@ var CONFS=[
  {s:"2027-11-13",e:"2027-11-15",a:"AAO 2027",n:"美国眼科学会年会（AAO 2027）",p:"美国拉斯维加斯 · Venetian",u:"https://www.aao.org/annual-meeting/past-and-future-meetings",core:1,note:"Subspecialty Day：11月12–13日"}
 ];
 
-var FILTERS=["即将召开","📮 截止节点","☆ 我的收藏","🗓 我的行程","🔥 我常看的","全部","⭐ 重点","国内会议"];
+var FILTERS=["即将召开","📮 截止节点","☆ 我的收藏","🗓 我的行程","🔥 我常看的","全部","⭐ 重点","国内会议","✍️ 可投稿"];
+/* 可订阅日历：ICS_FEEDS 是页面订阅面板与 scripts/build-ics.js 共用的唯一来源（[文件名, 显示名, 亚专业方向]） */
+var ICS_FEEDS=[["all","全部会议"],["core","重点会议"],["cn","国内会议"],["intl","国际会议"],
+ ["retina","视网膜","视网膜"],["cataract","白内障·屈光","白内障·屈光"],["glaucoma","青光眼","青光眼"],["optometry","视光·近视","视光·近视"],
+ ["pediatric","小儿·斜视","小儿·斜视"],["neuro","神经眼科","神经眼科"],["oculoplastic","眼眶·眼整形","眼眶·眼整形"],["ocular-surface","眼表·干眼","眼表·干眼"],["general","综合","综合"]];
 var DIRS=[
  ["视网膜",/视网膜|眼底|retina|黄斑|macula|玻璃体|apvrs|asrs|jrvs|iscev|血管/i],
  ["白内障·屈光",/白内障|屈光|escrs|ascrs|apacrs|jscrs/i],
@@ -332,7 +373,7 @@ function dirsOf(c){
  DIRS.forEach(function(x){if(x[1].test(t))d.push(x[0]);});
  c._d=d.length?d:["综合"];return c._d;
 }
-var state={q:"",f:"即将召开",d:[],r:[]}; // d：已选亚专业方向，可多选，空数组=全部方向
+var state={q:"",f:"即将召开",d:[],r:[],v:"list",cm:null,cd:""}; // d：已选亚专业方向，可多选，空数组=全部方向
 function lsGet(k,def){try{return JSON.parse(localStorage.getItem(k)||def);}catch(e){return JSON.parse(def);}}
 function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 function getClicks(){return lsGet("eyeconf_clicks","{}");}
@@ -410,10 +451,10 @@ function favCal(){var m=getFav(),l=CONFS.filter(function(c){return m[c.n]&&st(c)
  if(!l.length){toast("收藏里没有未开幕的会议");return;}saveIcs(l,"我收藏的眼科会议");}
 
 /* ---------- 复制会议信息 ---------- */
-function copyText(t){
+function copyText(t,msg){msg=msg||"已复制，可直接粘贴到微信群";
  function fb(){var ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();
-  var ok=false;try{ok=document.execCommand("copy");}catch(e){}ta.remove();toast(ok?"已复制，可直接粘贴到微信群":"复制失败，请长按手动复制");}
- if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){toast("已复制，可直接粘贴到微信群");},fb);else fb();
+  var ok=false;try{ok=document.execCommand("copy");}catch(e){}ta.remove();toast(ok?msg:"复制失败，请长按手动复制");}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){toast(msg);},fb);else fb();
 }
 function copyInfo(i){
  var c=CONFS[i],s=pd(c.s),L=["【"+(c.a||"眼科会议")+"】"+c.n,"📅 "+s.getFullYear()+"年"+dr(c),"📍 "+c.p];
@@ -505,7 +546,7 @@ function nextCore(){
   +nx+'<div class="nbtn"><span onclick="jump('+i+')">查看详情</span><span onclick="addCal('+i+')">📅 加入日历</span></div>';
 }
 function jump(i){
- state.f="全部";state.d=[];state.r=[];state.q="";document.getElementById("q").value="";syncChips();render();
+ state.f="全部";state.d=[];state.r=[];state.q="";state.v="list";document.getElementById("q").value="";syncChips();render();
  var el=document.getElementById("c"+i);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(function(){el.classList.remove("flash");},1800);}
 }
 
@@ -581,7 +622,7 @@ function tripHTML(){
  var fx=st(L[0].c);
  var h='<div class="tripsum glass"><div class="ts1">我的会议行程</div><div class="ts2"><b>'+L.length+'</b> 场　时间冲突 <b'+(T.pairs?' class="warn"':'')+'>'+T.pairs+'</b> 处</div>'
   +'<div class="ts3">下一场：'+shortName(L[0].c)+'（'+(fx.k==="now"?"进行中":fx.days+" 天后")+'）</div>'
-  +'<div class="tsb"><span class="act host" onclick="makeTripImg()">🖼 生成行程长图</span><span class="act" onclick="favCal()">📅 全部导入日历</span></div></div>';
+  +'<div class="tsb"><span class="act host" onclick="makeTripImg()">🖼 生成行程长图</span><span class="act" onclick="favCal()">📅 全部导入日历</span><span class="act" onclick="tripCopy()">📋 复制表格</span>'+(inWx?'':'<span class="act" onclick="tripCsv()">⬇ 下载 CSV</span>')+'</div></div>';
  var lm="";
  L.forEach(function(x){var c=x.c,s=pd(c.s),k=s.getFullYear()+"年"+(s.getMonth()+1)+"月",dl=nextDl(c);
   if(k!==lm){h+='<div class="month">'+k+'</div>';lm=k;}
@@ -592,6 +633,98 @@ function tripHTML(){
  });
  return h;
 }
+
+/* ---------- 可投稿：有未到期的「投稿/摘要/征文 + 截止」节点 ---------- */
+function subDl(c){var best=null;(c.hots||[]).forEach(function(h){var d=pd(h.d);
+ if(d>=today&&/截止/.test(h.t)&&/投稿|摘要|征文/.test(h.t)&&(!best||d<best.d))best={d:d,t:h.t};});return best;}
+
+/* ---------- 行程导出：复制表格 / 下载 CSV ---------- */
+function ymdDash(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
+function tripRows(){
+ var rows=[["会议名称","开始日期","结束日期","地点","亚专业方向","最近截止","官网","备注"]];
+ tripInfo().list.forEach(function(x){var c=x.c,dl=nextDl(c),note=[];
+  if(x.cf.length)note.push("与 "+x.cf.map(shortName).join("、")+" 时间重叠");
+  if(c.note)note.push(c.note);
+  rows.push([c.n,c.s,c.e,c.p,dirsOf(c).join("、"),dl?ymdDash(dl.d)+" "+dl.t:"",c.u||"",note.join("；")]);});
+ return rows;
+}
+function tripCopy(){
+ var t=tripRows().map(function(r){return r.map(function(v){return String(v).replace(/[\t\r\n]+/g," ");}).join("\t");}).join("\n");
+ copyText(t,"已复制表格，可直接粘贴到 Excel / WPS / 腾讯文档");
+}
+function tripCsv(){
+ if(inWx){toast("微信内无法下载文件，请点右上角「···」→「在浏览器打开」，或用「复制表格」");return;}
+ var t="\uFEFF"+tripRows().map(function(r){return r.map(function(v){return '"'+String(v).replace(/"/g,'""')+'"';}).join(",");}).join("\r\n");
+ var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));
+ a.download="我的眼科会议行程.csv";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+ toast("已导出 CSV，可用 Excel / WPS 打开");
+}
+
+/* ---------- 月历视图 ---------- */
+function calInit(){if(!state.cm)state.cm=new Date(today.getFullYear(),today.getMonth(),1);}
+function calMove(n){calInit();state.cm=new Date(state.cm.getFullYear(),state.cm.getMonth()+n,1);state.cd="";render();}
+function calToday(){state.cm=new Date(today.getFullYear(),today.getMonth(),1);state.cd=ymdDash(today);render();}
+function calPick(k){state.cd=(state.cd===k?"":k);render();}
+function setView(v){state.v=v;render();}
+function calMap(list){
+ var m={};
+ list.forEach(function(c){var d=pd(c.s),e=pd(c.e);
+  for(;d<=e;d=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1)){var k=ymdDash(d);(m[k]=m[k]||{c:[],r:[]}).c.push(c);}
+  (c.hots||[]).forEach(function(h){(m[h.d]=m[h.d]||{c:[],r:[]}).r.push({c:c,t:h.t});});});
+ return m;
+}
+function calHTML(list){
+ calInit();var cm=state.cm,Y=cm.getFullYear(),M=cm.getMonth(),map=calMap(list);
+ var off=(new Date(Y,M,1).getDay()+6)%7,start=new Date(Y,M,1-off),tk=ymdDash(today);
+ var h='<div class="calbox glass"><div class="calhd"><b>'+Y+'年'+(M+1)+'月</b><div class="nv"><span onclick="calMove(-1)">‹</span><span onclick="calToday()">今天</span><span onclick="calMove(1)">›</span></div></div><div class="calgrid">';
+ "一二三四五六日".split("").forEach(function(w){h+='<div class="wk">'+w+'</div>';});
+ for(var i=0;i<42;i++){
+  var d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+i);
+  if(i>=35&&d.getMonth()!==M)break;
+  var k=ymdDash(d),x=map[k],dots="";
+  if(x){
+   var hi=x.c.filter(function(c){return c.core||c.host;}).length,lo=x.c.length-hi,seq=[],a;
+   for(a=0;a<hi;a++)seq.push("g");for(a=0;a<lo;a++)seq.push("");if(x.r.length)seq.push("r");
+   seq.slice(0,3).forEach(function(t){dots+='<i'+(t?' class="'+t+'"':'')+'></i>';});
+   if(seq.length>3)dots+='<em>+'+(seq.length-3)+'</em>';
+  }
+  h+='<div class="dd'+(d.getMonth()!==M?" out":"")+(k===tk?" td":"")+(k===state.cd?" sel":"")+'" data-d="'+k+'" onclick="calPick(\''+k+'\')"><div class="n">'+d.getDate()+'</div><div class="dots">'+dots+'</div></div>';
+ }
+ h+='</div><div class="calleg"><span><i></i>会议</span><span><i class="g"></i>重点 / 主办</span><span><i class="r"></i>投稿 / 注册节点</span></div></div>';
+ var ms=ymdDash(new Date(Y,M,1)),me=ymdDash(new Date(Y,M+1,0)),inList,dls=[];
+ if(state.cd){
+  var dx=map[state.cd]||{c:[],r:[]};inList=dx.c.slice();dls=dx.r.map(function(r){return {c:r.c,t:r.t,d:""};});
+  h+='<div class="month">'+state.cd.replace(/^(\d+)-0?(\d+)-0?(\d+)$/,"$1年$2月$3日")+' · '+inList.length+' 场会议'+(dls.length?'，'+dls.length+' 个节点':'')+'</div>';
+ }else{
+  inList=list.filter(function(c){return c.s<=me&&c.e>=ms;});
+  Object.keys(map).sort().forEach(function(k){if(k>=ms&&k<=me)map[k].r.forEach(function(r){dls.push({c:r.c,t:r.t,d:k});});});
+  h+='<div class="month">'+(M+1)+'月 · '+inList.length+' 场会议'+(dls.length?'，'+dls.length+' 个节点':'')+'</div>';
+ }
+ dls.forEach(function(r){h+='<div class="caldl" onclick="jump('+CONFS.indexOf(r.c)+')">⏰ '+(r.d?md(pd(r.d))+" ":"")+shortName(r.c)+' · '+r.t+'</div>';});
+ if(!inList.length&&!dls.length)h+='<div class="empty">'+(state.cd?"这一天没有符合筛选条件的会议":"这个月没有符合筛选条件的会议")+'</div>';
+ inList.sort(function(a,b){return pd(a.s)-pd(b.s);}).forEach(function(c){h+=card(c);});
+ return {html:h,n:inList.length};
+}
+
+/* ---------- 订阅日历 ---------- */
+var subKey="core";
+function subUrl(k){return SITE_URL+"/ics/"+k+".ics";}
+function openSub(){
+ var h='<div class="shh">订阅会议日历</div><div class="shn">订阅后，会议日程和投稿 / 注册截止自动同步到手机日历；截止节点提前 3 天提醒，日历约每 12 小时刷新一次。</div><div class="subsel">';
+ ICS_FEEDS.forEach(function(f){h+='<span class="'+(f[0]===subKey?"on":"")+'" onclick="subPick(\''+f[0]+'\')">'+f[1]+'</span>';});
+ var u=subUrl(subKey),wc=u.replace(/^https?:/,"webcal:");
+ h+='</div><div class="sublink">'+u+'</div><div class="subgo">'
+  +(inWx?'<span onclick="toast(\'请点右上角「···」→「在浏览器打开」后再订阅\')">一键订阅</span>':'<a href="'+wc+'">一键订阅</a>')
+  +'<span onclick="copyText(\''+u+'\',\'已复制订阅链接\')">复制链接</span></div>'
+  +'<div class="subhow"><b>iPhone / Mac：</b>点「一键订阅」→ 订阅；或 设置 → 日历 → 账户 → 添加账户 → 其他 → 添加已订阅的日历，粘贴链接。<br>'
+  +'<b>安卓 / 华为：</b>多数系统日历不支持订阅，建议用 Google 日历或 Outlook，或在每张会议卡片点「📅 加入日历」。<br>'
+  +'<b>Google 日历（网页版）：</b>左侧「其他日历」＋ → 通过网址添加，粘贴链接。<br>'
+  +'<b>Outlook：</b>添加日历 → 从 Internet 订阅，粘贴链接。<br>'
+  +'<b>微信内：</b>先点右上角「···」→「在浏览器打开」，或复制链接到系统浏览器。</div>'
+  +'<div class="shx" onclick="closeContact()">关闭</div>';
+ document.getElementById("sheetBody").innerHTML=h;document.getElementById("sheet").className="show";
+}
+function subPick(k){subKey=k;openSub();}
 
 /* ---------- 海报绘制（canvas，只在本机生成） ---------- */
 var FONT='"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","WenQuanYi Zen Hei",sans-serif';
@@ -714,6 +847,9 @@ function render(){
  var q=state.q.trim().toLowerCase();
  var box=document.getElementById("list"),stats=document.getElementById("stats");
  var noFlt=(state.f==="🗓 我的行程"||state.f==="🔥 我常看的");
+ var spec=(noFlt||state.f==="📮 截止节点");
+ document.getElementById("seg").style.display=spec?"none":"";
+ Array.prototype.forEach.call(document.getElementById("seg").children,function(x){x.classList.toggle("on",x.getAttribute("data-v")===state.v);});
  ["dirs","regs"].forEach(function(id){document.getElementById(id).style.display=noFlt?"none":"";});
  if(state.f==="📮 截止节点"){
   var r=deadlines(q);box.innerHTML=r.html;
@@ -743,14 +879,18 @@ function render(){
   if(state.f==="国内会议"&&!c.cn)return false;
   if(state.f==="☆ 我的收藏"&&!fav[c.n])return false;
   if(state.f==="🆕 近期新增"&&!isNew(c))return false;
+  if(state.f==="✍️ 可投稿"&&!subDl(c))return false;
   return passDir(c)&&passReg(c)&&passQ(c,q);
- }).sort(function(a,b){return pd(a.s)-pd(b.s);});
+ }).sort(function(a,b){return state.f==="✍️ 可投稿"?subDl(a).d-subDl(b).d||pd(a.s)-pd(b.s):pd(a.s)-pd(b.s);});
+ if(state.v==="cal"){var cv=calHTML(list);box.innerHTML=cv.html;
+  stats.textContent="月历按当前筛选显示；点日期查看当天，点 ‹ › 切换月份";return;}
  var pre="";
  if(state.f==="☆ 我的收藏"&&list.length)pre='<div class="favbar"><span onclick="favCal()">📅 把收藏的未开幕会议一键导入日历</span></div>';
  if(!list.length){box.innerHTML=state.f==="☆ 我的收藏"?'<div class="empty">还没有收藏 🙂<br>点会议卡片上的「☆ 收藏」，就能在这里集中查看，并一键导入手机日历。<br>收藏只存在本机浏览器。</div>':'<div class="empty">没有符合条件的会议</div>';}
- else{var h=pre,lm="";
-  list.forEach(function(c){var d=pd(c.s),k=d.getFullYear()+"年"+(d.getMonth()+1)+"月";
-   if(k!==lm){h+='<div class="month">'+k+'</div>';lm=k;}h+=card(c);});
+ else{var h=pre,lm="",sub=state.f==="✍️ 可投稿";
+  list.forEach(function(c){var d=pd(c.s),k=sub?"":d.getFullYear()+"年"+(d.getMonth()+1)+"月";
+   if(sub){var sd=subDl(c);h+='<div class="caldl" style="background:rgba(254,243,199,.7);color:#92400e" onclick="jump('+CONFS.indexOf(c)+')">✍️ '+md(sd.d)+' · '+sd.t+'</div>';}
+   else if(k!==lm){h+='<div class="month">'+k+'</div>';lm=k;}h+=card(c);});
   box.innerHTML=h;}
  var fut=CONFS.map(function(c){return st(c);}).filter(function(x){return x.k==="future";});
  stats.textContent="显示 "+list.length+" 场"+(state.d.length?"（"+state.d.join("、")+"）":"")+(state.r.length?"（"+state.r.join("、")+"）":"")+" · 共收录 "+CONFS.length+" 场，其中未开幕 "+fut.length+" 场";

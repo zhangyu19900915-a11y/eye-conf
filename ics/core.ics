@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yixuejinxingshi//eyeconf//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:眼科会议速查 · 重点会议
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
+ 新于 2026-12-09
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:11f7kq6@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:第十三届上海眼科公济论坛暨上海交通大学医学院
+ 附属第一人民医院眼科建科80周年暨南院建院20周年暨南
+ 部眼科新大楼落成典礼
+LOCATION:中国上海
+DESCRIPTION:第十三届上海眼科公济论坛暨上海交通大学医学
+ 院附属第一人民医院眼科建科80周年暨南院建院20周年暨
+ 南部眼科新大楼落成典礼\n官网：https://gongji2026.sciconf.cn\
+ n详情：http://meeting.globalstar.org.cn/#c=11f7kq6\n—— 来自《医
+ 学进行时》眼科会议速查
+URL:https://gongji2026.sciconf.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8oq9@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270110
+SUMMARY:2027“海上之光”眼视光学与视觉科学学术会议暨第
+ 十五届“关爱近视·微笑”学术交流会
+LOCATION:中国上海
+DESCRIPTION:2027“海上之光”眼视光学与视觉科学学术会议
+ 暨第十五届“关爱近视·微笑”学术交流会\n官网：http://
+ smilevision.com.cn\n详情：http://meeting.globalstar.org.cn/#c=9e8oq9\n
+ —— 来自《医学进行时》眼科会议速查
+URL:http://smilevision.com.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fq7rmx@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:2027“光明之路•五官健康”大会、2027“强基创新·
+ 眼科专科能力建设”会议
+LOCATION:中国上海
+DESCRIPTION:2027“光明之路•五官健康”大会、2027“强基创
+ 新·眼科专科能力建设”会议\n官网：https://FODC.sciconf.cn\n
+ 详情：http://meeting.globalstar.org.cn/#c=fq7rmx\n—— 来自《医
+ 学进行时》眼科会议速查
+URL:https://FODC.sciconf.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:121lg1c@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:APAO 2027
+LOCATION:新加坡 · Suntec 会展中心
+DESCRIPTION:第42届亚太眼科学会大会（APAO 2027）\n投稿：摘
+ 要已截止（延长至2026年9月16日）\n注册：早鸟价 US$96–53
+ 0，按参会身份及国家/地区 GDP 分档；10月13日–2027年2月2
+ 5日 Advance 价，2月26日起 Standard 价；签证邀请函需完成缴
+ 费后申请\n下届 APAO 2028：3月16–19日·马尼拉；APAO 2029：3
+ 月28日–4月1日·京都\n官网：https://2027.apaophth.org/\n详情
+ ：http://meeting.globalstar.org.cn/#c=121lg1c\n—— 来自《医学进
+ 行时》眼科会议速查
+URL:https://2027.apaophth.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:121lg1c-20270225-1@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:⏰ APAO 2027 · Advance 价截止，此后 Standard 价
+DESCRIPTION:第42届亚太眼科学会大会（APAO 2027）\nAdvance 价截
+ 止，此后 Standard 价\n详情：http://meeting.globalstar.org.cn/#c=12
+ 1lg1c
+URL:http://meeting.globalstar.org.cn/#c=121lg1c
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:APAO 2027 Advance 价截止，此后 Standard 价（3天后）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1shp4t7@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:第十一届眼科学教育大会
+LOCATION:中国北京 · 北京国际会议中心
+DESCRIPTION:第十一届眼科学教育大会\n投稿：征文截止2027年
+ 1月31日（第一轮通知）\n官网：http://www.womeneyedoctor.com.cn\
+ n详情：http://meeting.globalstar.org.cn/#c=1shp4t7\n—— 来自《医
+ 学进行时》眼科会议速查
+URL:http://www.womeneyedoctor.com.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1shp4t7-20270131-0@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:⏰ 第十一届眼科学教育大会 · 征文投稿截止
+DESCRIPTION:第十一届眼科学教育大会\n征文投稿截止\n详情
+ ：http://meeting.globalstar.org.cn/#c=1shp4t7
+URL:http://meeting.globalstar.org.cn/#c=1shp4t7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:第十一届眼科学教育大会 征文投稿截止（3天后
+ ）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1etv6vn@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Retina China 2027
+LOCATION:江苏无锡 · 无锡国际会议中心
+DESCRIPTION:第二十八届眼底病论坛暨国际视网膜研讨会（Ret
+ ina China 2027）\n投稿：投稿截止2027年2月28日\n官网：http://
+ www.cofds.com.cn\n详情：http://meeting.globalstar.org.cn/#c=1etv6vn\n
+ —— 来自《医学进行时》眼科会议速查
+URL:http://www.cofds.com.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1etv6vn-20270228-0@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:⏰ Retina China 2027 · 投稿截止
+DESCRIPTION:第二十八届眼底病论坛暨国际视网膜研讨会（Ret
+ ina China 2027）\n投稿截止\n详情：http://meeting.globalstar.org.cn
+ /#c=1etv6vn
+URL:http://meeting.globalstar.org.cn/#c=1etv6vn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Retina China 2027 投稿截止（3天后）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t7lr9c@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:2027角膜病学术交流会暨第二十六届角膜及眼表疾病
+ 学术大会、第十九届角膜屈光手术年会
+LOCATION:山东济南
+DESCRIPTION:2027角膜病学术交流会暨第二十六届角膜及眼表
+ 疾病学术大会、第十九届角膜屈光手术年会\n官网：http:/
+ /www.cornea.com.cn/\n详情：http://meeting.globalstar.org.cn/#c=t7lr9c\n
+ —— 来自《医学进行时》眼科会议速查
+URL:http://www.cornea.com.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qbk7wv@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270507
+SUMMARY:ARVO 2027
+LOCATION:美国圣迭戈
+DESCRIPTION:美国视觉与眼科研究协会年会（ARVO 2027）\n投稿
+ ：主会摘要已于2026年12月4日截止（未见延期通知）；2027
+ 年1月14日通知录用\nImaging in the Eye 单元摘要另有截止：20
+ 27年2月5日17:00（美东），以官网为准\n官网：https://www.arv
+ o.org/annual-meeting\n详情：http://meeting.globalstar.org.cn/#c=qbk7wv\
+ n—— 来自《医学进行时》眼科会议速查
+URL:https://www.arvo.org/annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1l0hev4@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:2027干眼康复学术年会暨第十届干眼西湖学术交流会
+ 议、干眼诊疗中心基层规范化建设培训
+LOCATION:浙江杭州 · 杭州国际博览中心二期
+DESCRIPTION:2027干眼康复学术年会暨第十届干眼西湖学术交
+ 流会议、干眼诊疗中心基层规范化建设培训\n官网：http:/
+ /www.dryeye.org.cn\n详情：http://meeting.globalstar.org.cn/#c=1l0hev4\n
+ —— 来自《医学进行时》眼科会议速查
+URL:http://www.dryeye.org.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vsitv@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:EURETINA 2027
+LOCATION:丹麦哥本哈根 · Bella Center
+DESCRIPTION:第27届欧洲视网膜专家学会大会（EURETINA 2027）\n9
+ 月15日 EIS 创新专场\n官网：https://euretina.org/future-meetings/\
+ n详情：http://meeting.globalstar.org.cn/#c=vsitv\n—— 来自《医
+ 学进行时》眼科会议速查
+URL:https://euretina.org/future-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bu2tbs@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271116
+SUMMARY:AAO 2027
+LOCATION:美国拉斯维加斯 · Venetian
+DESCRIPTION:美国眼科学会年会（AAO 2027）\nSubspecialty Day：11
+ 月12–13日\n官网：https://www.aao.org/annual-meeting/past-and-future
+ -meetings\n详情：http://meeting.globalstar.org.cn/#c=bu2tbs\n—— 来
+ 自《医学进行时》眼科会议速查
+URL:https://www.aao.org/annual-meeting/past-and-future-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

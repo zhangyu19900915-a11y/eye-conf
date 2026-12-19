@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yixuejinxingshi//eyeconf//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:眼科会议速查 · 视光·近视
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
+ 新于 2026-12-09
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9e8oq9@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270110
+SUMMARY:2027“海上之光”眼视光学与视觉科学学术会议暨第
+ 十五届“关爱近视·微笑”学术交流会
+LOCATION:中国上海
+DESCRIPTION:2027“海上之光”眼视光学与视觉科学学术会议
+ 暨第十五届“关爱近视·微笑”学术交流会\n官网：http://
+ smilevision.com.cn\n详情：http://meeting.globalstar.org.cn/#c=9e8oq9\n
+ —— 来自《医学进行时》眼科会议速查
+URL:http://smilevision.com.cn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hzd0ux@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:SECO 2027
+LOCATION:美国亚特兰大 · Georgia World Congress Center
+DESCRIPTION:美国东南视光大会（SECO 2027）\n详情：http://meetin
+ g.globalstar.org.cn/#c=hzd0ux\n—— 来自《医学进行时》眼科会
+ 议速查
+URL:http://meeting.globalstar.org.cn/#c=hzd0ux
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1j6yola@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Vision Expo 2027
+LOCATION:美国拉斯维加斯 · Venetian
+DESCRIPTION:美国国际视光眼镜展（Vision Expo 2027）\n视光与眼
+ 镜行业展会，含继续教育课程\n详情：http://meeting.globalsta
+ r.org.cn/#c=1j6yola\n—— 来自《医学进行时》眼科会议速查
+URL:http://meeting.globalstar.org.cn/#c=1j6yola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iuju4z@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:2027年西部国际近视防控与视觉健康学术会议
+LOCATION:四川成都
+DESCRIPTION:2027年西部国际近视防控与视觉健康学术会议\n日
+ 期据《中国眼科报》2027会议汇总，待官方通知确认\n详
+ 情：http://meeting.globalstar.org.cn/#c=iuju4z\n—— 来自《医学
+ 进行时》眼科会议速查
+URL:http://meeting.globalstar.org.cn/#c=iuju4z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ut88r4@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:COOC 2027
+LOCATION:中国上海
+DESCRIPTION:第二十七届国际眼科临床创新学术会议、第二十
+ 七届国际眼视光新技术学术会议（COOC 2027）\n第一轮通知
+ 标题为4月8–10日，同期展会4月9–10日；场馆待官宣（往
+ 届为上海跨国采购会展中心）\n官网：https://mm.sciconf.cn/cn
+ /minisite/content/37506?m=2178328\n详情：http://meeting.globalstar.org.
+ cn/#c=1ut88r4\n—— 来自《医学进行时》眼科会议速查
+URL:https://mm.sciconf.cn/cn/minisite/content/37506?m=2178328
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m7dfcb@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Bright China 2027
+LOCATION:江苏无锡
+DESCRIPTION:Bright China 2027 明眸中国近视防控大会暨国际近视
+ 研讨会\n日期据《中国眼科报》2027会议汇总，待官方通
+ 知确认\n详情：http://meeting.globalstar.org.cn/#c=m7dfcb\n—— 来
+ 自《医学进行时》眼科会议速查
+URL:http://meeting.globalstar.org.cn/#c=m7dfcb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17mfxoc@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:Optometry's Meeting 2027
+LOCATION:美国波士顿 · BCEC 会展中心
+DESCRIPTION:第130届美国视光大会（Optometry's Meeting 2027）\n第1
+ 30届 AOA 大会暨第59届 AOSA 会议\n官网：https://www.optometrysme
+ eting.org/about/future-optometrys-meetings\n详情：http://meeting.global
+ star.org.cn/#c=17mfxoc\n—— 来自《医学进行时》眼科会议速
+ 查
+URL:https://www.optometrysmeeting.org/about/future-optometrys-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1tws1hj@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271114
+SUMMARY:Academy 2027
+LOCATION:美国圣安东尼奥
+DESCRIPTION:美国视光学学会年会（Academy 2027 / AAOPT）\n官网
+ ：https://aaopt.org/meetings/future-meetings/\n详情：http://meeting.gl
+ obalstar.org.cn/#c=1tws1hj\n—— 来自《医学进行时》眼科会议
+ 速查
+URL:https://aaopt.org/meetings/future-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

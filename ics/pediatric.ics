@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yixuejinxingshi//eyeconf//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:眼科会议速查 · 小儿·斜视
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
+ 新于 2026-12-09
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dpbwfz@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:AAPOS 2027
+LOCATION:美国华盛顿 · Marriott Marquis
+DESCRIPTION:第52届美国小儿眼科与斜视协会年会（AAPOS 2027）
+ \n投稿：论文/壁报/Workshop 摘要已于2026年9月22日截止；202
+ 6年7月后入学的 Fellow 须9月22日前提交题目与作者，完整
+ 摘要可延至10月29日；11月下旬通知结果\n官网：https://aapo
+ s.org/education-and-events/annual-meeting2027\n详情：http://meeting.glo
+ balstar.org.cn/#c=dpbwfz\n—— 来自《医学进行时》眼科会议
+ 速查
+URL:https://aapos.org/education-and-events/annual-meeting2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4gswc@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:APSPOS 2027
+LOCATION:中国天津 · 香格里拉大酒店
+DESCRIPTION:第四届亚太斜视与小儿眼科学会大会暨2027年全
+ 国斜视与小儿眼科大会（APSPOS & CAPOS 2027）\n投稿：征文
+ 已于2026年12月1日截止\nAPSPOS 与中国小儿眼科与斜视学组
+ （CAPOS）联合举办，AAPOS 国际专题研讨参与；同期举办202
+ 7海河眼科大会\n官网：https://mm.sciconf.cn/cn/web/index/35830\n
+ 详情：http://meeting.globalstar.org.cn/#c=4gswc\n—— 来自《医学
+ 进行时》眼科会议速查
+URL:https://mm.sciconf.cn/cn/web/index/35830
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4yl2t3@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270516
+SUMMARY:WCPOS VI
+LOCATION:墨西哥坎昆
+DESCRIPTION:第6届世界小儿眼科与斜视大会（WSPOS WCPOS VI）\n
+ 官网：https://wspos.org/category/wcpos-vi/\n详情：http://meeting.glo
+ balstar.org.cn/#c=4yl2t3\n—— 来自《医学进行时》眼科会议
+ 速查
+URL:https://wspos.org/category/wcpos-vi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ml5du@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:ESA 2027
+LOCATION:意大利贝加莫 · Centro Congressi Giovanni XXIII
+DESCRIPTION:第45届欧洲斜视学会年会（ESA 2027）\n《中国眼科
+ 报》汇总写作6月24–26日，另有来源为6月23–26日（含课
+ 程日）\n详情：http://meeting.globalstar.org.cn/#c=3ml5du\n—— 来
+ 自《医学进行时》眼科会议速查
+URL:http://meeting.globalstar.org.cn/#c=3ml5du
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ygge2f@meeting.globalstar.org.cn
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271003
+SUMMARY:EPOS 2027
+LOCATION:西班牙巴塞罗那
+DESCRIPTION:第52届欧洲小儿眼科学会年会（EPOS 2027）\n日期
+ 各来源不一致：《中国眼科报》汇总为9月30日–10月2日
+ ，另有第三方列为2027年4月，待官网确认\n详情：http://mee
+ ting.globalstar.org.cn/#c=1ygge2f\n—— 来自《医学进行时》眼
+ 科会议速查
+URL:http://meeting.globalstar.org.cn/#c=1ygge2f
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
