@@ -205,12 +205,11 @@ DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270920
 SUMMARY:EURETINA 2027
-LOCATION:丹麦哥本哈根（具体场馆待官网确认）
+LOCATION:丹麦哥本哈根 · Bella Center
 DESCRIPTION:第27届欧洲视网膜专家学会大会（EURETINA 2027）\n9
- 月15日 EIS 创新专场；官网日程页目前场馆仍为 TBC，第三
- 方listing写作 Bella Center\n官网：https://euretina.org/future-meetin
- gs/\n详情：http://meeting.globalstar.org.cn/#c=vsitv\n—— 来自《
- 医学进行时》2027会议查询
+ 月15日 EIS 创新专场\n官网：https://euretina.org/future-meetings/\
+ n详情：http://meeting.globalstar.org.cn/#c=vsitv\n—— 来自《医
+ 学进行时》2027会议查询
 URL:https://euretina.org/future-meetings/
 TRANSP:TRANSPARENT
 END:VEVENT

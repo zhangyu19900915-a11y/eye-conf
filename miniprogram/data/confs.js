@@ -688,10 +688,10 @@ module.exports = {
    "e": "2027-09-19",
    "a": "EURETINA 2027",
    "n": "第27届欧洲视网膜专家学会大会（EURETINA 2027）",
-   "p": "丹麦哥本哈根（具体场馆待官网确认）",
+   "p": "丹麦哥本哈根 · Bella Center",
    "u": "https://euretina.org/future-meetings/",
    "core": 1,
-   "note": "9月15日 EIS 创新专场；官网日程页目前场馆仍为 TBC，第三方listing写作 Bella Center"
+   "note": "9月15日 EIS 创新专场"
   },
   {
    "s": "2027-09-30",
