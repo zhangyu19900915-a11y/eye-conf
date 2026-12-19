@@ -113,7 +113,7 @@ function shareText(c, t) {
   if (c.sub) L.push('📝 投稿：' + c.sub);
   if (c.reg) L.push('🎫 注册：' + c.reg);
   if (c.u) L.push('🔗 ' + c.u);
-  L.push('—— 《医学进行时》眼科会议速查小程序');
+  L.push('—— 《医学进行时》2027会议查询小程序');
   return L.join('\n');
 }
 

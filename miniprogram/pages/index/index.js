@@ -61,6 +61,6 @@ Page({
   onSearch(e) { this.setData({ q: e.detail.value }); this.refresh(); },
   open(e) { wx.navigateTo({ url: '/pages/detail/detail?id=' + e.currentTarget.dataset.id }); },
 
-  onShareAppMessage() { return { title: '眼科会议速查：国内外会议时间、投稿与注册截止', path: '/pages/index/index' }; },
-  onShareTimeline() { return { title: '眼科会议速查 · 医学进行时' }; }
+  onShareAppMessage() { return { title: '2027会议查询：国内外会议时间、投稿与注册截止', path: '/pages/index/index' }; },
+  onShareTimeline() { return { title: '2027会议查询 · 医学进行时' }; }
 });
