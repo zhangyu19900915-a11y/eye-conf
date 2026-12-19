@@ -38,7 +38,7 @@ const stampDT = ymd(STAMP) + 'T000000Z';
 
 function events(c) {
   const id = hid(c.n), nm = c.a || c.n, link = SITE + '/#c=' + id, ev = [];
-  const desc = [c.n, c.sub ? '投稿：' + c.sub : '', c.reg ? '注册：' + c.reg : '', c.note || '', c.u ? '官网：' + c.u : '', '详情：' + link, '—— 来自《医学进行时》眼科会议速查'].filter(Boolean).join('\n');
+  const desc = [c.n, c.sub ? '投稿：' + c.sub : '', c.reg ? '注册：' + c.reg : '', c.note || '', c.u ? '官网：' + c.u : '', '详情：' + link, '—— 来自《医学进行时》2027会议查询'].filter(Boolean).join('\n');
   ev.push(['BEGIN:VEVENT', 'UID:' + id + '@' + HOST, 'DTSTAMP:' + stampDT,
     'DTSTART;VALUE=DATE:' + ymd(c.s), 'DTEND;VALUE=DATE:' + ymd(addDay(c.e)),
     'SUMMARY:' + esc(nm), 'LOCATION:' + esc(c.p), 'DESCRIPTION:' + esc(desc), 'URL:' + (c.u || link),
@@ -68,7 +68,7 @@ fs.readdirSync(outDir).filter(f => f.endsWith('.ics')).forEach(f => fs.unlinkSyn
 FEEDS.forEach(feed => {
   const list = pick(feed).sort((a, b) => a.s.localeCompare(b.s));
   let lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//yixuejinxingshi//eyeconf//CN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-    'X-WR-CALNAME:' + esc('眼科会议速查 · ' + feed[1]), 'X-WR-TIMEZONE:Asia/Shanghai', 'X-WR-CALDESC:' + esc('《医学进行时》整理，以各会议官网为准；更新于 ' + STAMP),
+    'X-WR-CALNAME:' + esc('2027会议查询 · ' + feed[1]), 'X-WR-TIMEZONE:Asia/Shanghai', 'X-WR-CALDESC:' + esc('《医学进行时》整理，以各会议官网为准；更新于 ' + STAMP),
     'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H'];
   list.forEach(c => { events(c).forEach(e => { lines = lines.concat(e); }); });
   lines.push('END:VCALENDAR');

@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//yixuejinxingshi//eyeconf//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:眼科会议速查 · 青光眼
+X-WR-CALNAME:2027会议查询 · 青光眼
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
- 新于 2026-12-09
+ 新于 2026-12-19
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ubm8qd@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270308
 SUMMARY:AGS 2027
@@ -20,13 +20,13 @@ DESCRIPTION:第37届美国青光眼协会年会（AGS 2027）\n摘要截止
  日期待官网公布（往年在会前一年10月上旬，请留意）\n
  官网：https://www.americanglaucomasociety.net/meetings-events/annual-me
  eting\n详情：http://meeting.globalstar.org.cn/#c=ubm8qd\n—— 来自
- 《医学进行时》眼科会议速查
+ 《医学进行时》2027会议查询
 URL:https://www.americanglaucomasociety.net/meetings-events/annual-meeting
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1exbbp1@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270424
 SUMMARY:WGC 2027
@@ -35,14 +35,14 @@ DESCRIPTION:第12届世界青光眼大会（WGC 2027）\n投稿：仅限在
  线平台投稿，英文结构式摘要 ≤2500 字符；11月底前通知
  录用（口头/壁报）\n注册：注册咨询 WGC-registration@mci-grou
  p.com\n官网：https://worldglaucomacongress.org/\n详情：http://meetin
- g.globalstar.org.cn/#c=1exbbp1\n—— 来自《医学进行时》眼科
- 会议速查
+ g.globalstar.org.cn/#c=1exbbp1\n—— 来自《医学进行时》2027会
+ 议查询
 URL:https://worldglaucomacongress.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1exbbp1-20270118-1@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:⏰ WGC 2027 · 早鸟注册截止
@@ -58,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1exbbp1-20270315-2@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:⏰ WGC 2027 · 常规注册截止
@@ -74,15 +74,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:16uhur1@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271017
 SUMMARY:AACGC 2027
 LOCATION:印度尼西亚雅加达
 DESCRIPTION:第18届亚洲闭角型青光眼俱乐部会议（AACGC 2027）
  \n与第11届印尼全国青光眼会议联合举办\n详情：http://meet
- ing.globalstar.org.cn/#c=16uhur1\n—— 来自《医学进行时》眼科
- 会议速查
+ ing.globalstar.org.cn/#c=16uhur1\n—— 来自《医学进行时》2027
+ 会议查询
 URL:http://meeting.globalstar.org.cn/#c=16uhur1
 TRANSP:TRANSPARENT
 END:VEVENT

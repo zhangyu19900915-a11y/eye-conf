@@ -1,6 +1,6 @@
 // 由 scripts/build-mp-data.js 从 index.html 自动生成，请勿手改
 module.exports = {
- "updated": "2026-12-09",
+ "updated": "2026-12-19",
  "list": [
   {
    "s": "2026-12-19",
@@ -340,6 +340,16 @@ module.exports = {
    "note": "日期据《中国眼科报》2027会议汇总，待官方通知确认"
   },
   {
+   "add": "2026-12-19",
+   "s": "2027-04-23",
+   "e": "2027-04-25",
+   "n": "第十一届临床眼科大会暨中国非公立医疗机构协会眼科专业委员会年会",
+   "p": "中国上海",
+   "u": "",
+   "cn": 1,
+   "note": "据 Eye Show「2027国内外眼科会议」汇总，待官方通知确认"
+  },
+  {
    "add": "2026-12-11",
    "s": "2027-03-11",
    "e": "2027-03-14",
@@ -504,7 +514,7 @@ module.exports = {
    "p": "马来西亚吉隆坡",
    "u": "",
    "g": "APVRS 2027 Kuala Lumpur Asia Pacific Vitreo-Retina Society congress",
-   "note": "据《中国眼科报》汇总，其他来源未查到；大会主席为马来西亚 Mano Shunmugam，待官网确认"
+   "note": "《中国眼科报》与 Eye Show 汇总均作此日期，官网待确认；大会主席为马来西亚 Mano Shunmugam"
   },
   {
    "add": "2026-12-11",
@@ -763,14 +773,14 @@ module.exports = {
    "u": "https://aaopt.org/meetings/future-meetings/"
   },
   {
-   "s": "2027-11-13",
+   "s": "2027-11-12",
    "e": "2027-11-15",
    "a": "AAO 2027",
    "n": "美国眼科学会年会（AAO 2027）",
    "p": "美国拉斯维加斯 · Venetian",
    "u": "https://www.aao.org/annual-meeting/past-and-future-meetings",
    "core": 1,
-   "note": "Subspecialty Day：11月12–13日"
+   "note": "Subspecialty Day：11月12–13日；官网与 Eye Show 汇总均写作11月12–15日"
   }
  ]
 };

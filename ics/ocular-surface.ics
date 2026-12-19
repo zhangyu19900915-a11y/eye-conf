@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//yixuejinxingshi//eyeconf//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:眼科会议速查 · 眼表·干眼
+X-WR-CALNAME:2027会议查询 · 眼表·干眼
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
- 新于 2026-12-09
+ 新于 2026-12-19
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:t7lr9c@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:2027角膜病学术交流会暨第二十六届角膜及眼表疾病
@@ -20,13 +20,13 @@ LOCATION:山东济南
 DESCRIPTION:2027角膜病学术交流会暨第二十六届角膜及眼表
  疾病学术大会、第十九届角膜屈光手术年会\n官网：http:/
  /www.cornea.com.cn/\n详情：http://meeting.globalstar.org.cn/#c=t7lr9c\n
- —— 来自《医学进行时》眼科会议速查
+ —— 来自《医学进行时》2027会议查询
 URL:http://www.cornea.com.cn/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1l0hev4@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:2027干眼康复学术年会暨第十届干眼西湖学术交流会
@@ -35,21 +35,21 @@ LOCATION:浙江杭州 · 杭州国际博览中心二期
 DESCRIPTION:2027干眼康复学术年会暨第十届干眼西湖学术交
  流会议、干眼诊疗中心基层规范化建设培训\n官网：http:/
  /www.dryeye.org.cn\n详情：http://meeting.globalstar.org.cn/#c=1l0hev4\n
- —— 来自《医学进行时》眼科会议速查
+ —— 来自《医学进行时》2027会议查询
 URL:http://www.dryeye.org.cn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:on140g@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:EuCornea 2027
 LOCATION:匈牙利布达佩斯
 DESCRIPTION:欧洲角膜与眼表疾病学会大会（EuCornea 2027）\n日
  期地点仅见第三方会议日历，待官网确认\n详情：http://me
- eting.globalstar.org.cn/#c=on140g\n—— 来自《医学进行时》眼
- 科会议速查
+ eting.globalstar.org.cn/#c=on140g\n—— 来自《医学进行时》2027
+ 会议查询
 URL:http://meeting.globalstar.org.cn/#c=on140g
 TRANSP:TRANSPARENT
 END:VEVENT

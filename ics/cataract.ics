@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//yixuejinxingshi//eyeconf//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:眼科会议速查 · 白内障·屈光
+X-WR-CALNAME:2027会议查询 · 白内障·屈光
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
- 新于 2026-12-09
+ 新于 2026-12-19
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:u20vh0@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270321
 SUMMARY:ESCRS Winter 2027
@@ -20,13 +20,13 @@ DESCRIPTION:第31届欧洲白内障与屈光外科医师学会冬季会议
  （ESCRS Winter Meeting 2027）\n日期地点取自 ESCRS 活动页；部
  分第三方日历写作2月28日–3月2日，以官网为准\n官网：h
  ttps://wintermeeting.escrs.org/\n详情：http://meeting.globalstar.org.cn
- /#c=u20vh0\n—— 来自《医学进行时》眼科会议速查
+ /#c=u20vh0\n—— 来自《医学进行时》2027会议查询
 URL:https://wintermeeting.escrs.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15p1y2z@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270406
 SUMMARY:ASCRS 2027
@@ -35,13 +35,13 @@ DESCRIPTION:美国白内障和屈光手术学会年会（ASCRS 2027）\n投
  稿：论文/壁报投稿窗口 2026年7月14日–9月7日（已截止）
  ，12月中旬通知录用\n4月2日为 ASCRS Subspecialty Day\n官网：h
  ttps://annualmeeting.ascrs.org/\n详情：http://meeting.globalstar.org.cn
- /#c=15p1y2z\n—— 来自《医学进行时》眼科会议速查
+ /#c=15p1y2z\n—— 来自《医学进行时》2027会议查询
 URL:https://annualmeeting.ascrs.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15p1y2z-20270125-0@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:⏰ ASCRS 2027 · 电子壁报评审上传截止
@@ -58,7 +58,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:15p1y2z-20270225-1@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:⏰ ASCRS 2027 · 补全结果/上传壁报与课程资料截止
@@ -76,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:t7lr9c@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:2027角膜病学术交流会暨第二十六届角膜及眼表疾病
@@ -85,26 +85,26 @@ LOCATION:山东济南
 DESCRIPTION:2027角膜病学术交流会暨第二十六届角膜及眼表
  疾病学术大会、第十九届角膜屈光手术年会\n官网：http:/
  /www.cornea.com.cn/\n详情：http://meeting.globalstar.org.cn/#c=t7lr9c\n
- —— 来自《医学进行时》眼科会议速查
+ —— 来自《医学进行时》2027会议查询
 URL:http://www.cornea.com.cn/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1dyzoe5@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270606
 SUMMARY:APACRS 2027
 LOCATION:印度尼西亚巴厘岛
 DESCRIPTION:第39届亚太白内障和屈光外科医师协会年会（APAC
  RS 2027）\n官网：https://apacrs.org/\n详情：http://meeting.globalst
- ar.org.cn/#c=1dyzoe5\n—— 来自《医学进行时》眼科会议速查
+ ar.org.cn/#c=1dyzoe5\n—— 来自《医学进行时》2027会议查询
 URL:https://apacrs.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:14f09wu@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
 SUMMARY:ESCRS 2027
@@ -113,7 +113,7 @@ DESCRIPTION:第45届欧洲白内障与屈光外科医师学会年会（ESCR
  S 2027）\n投稿：教学课程（Instructional Course）投稿2026年10
  月23日截止，2027年1月底通知\n下届 ESCRS 2028：10月6–10日\
  n官网：https://congress.escrs.org/\n详情：http://meeting.globalstar.
- org.cn/#c=14f09wu\n—— 来自《医学进行时》眼科会议速查
+ org.cn/#c=14f09wu\n—— 来自《医学进行时》2027会议查询
 URL:https://congress.escrs.org/
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//yixuejinxingshi//eyeconf//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:眼科会议速查 · 综合
+X-WR-CALNAME:2027会议查询 · 综合
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:《医学进行时》整理，以各会议官网为准；更
- 新于 2026-12-09
+ 新于 2026-12-19
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:11f7kq6@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:第十三届上海眼科公济论坛暨上海交通大学医学院
@@ -22,40 +22,40 @@ DESCRIPTION:第十三届上海眼科公济论坛暨上海交通大学医学
  院附属第一人民医院眼科建科80周年暨南院建院20周年暨
  南部眼科新大楼落成典礼\n官网：https://gongji2026.sciconf.cn\
  n详情：http://meeting.globalstar.org.cn/#c=11f7kq6\n—— 来自《医
- 学进行时》眼科会议速查
+ 学进行时》2027会议查询
 URL:https://gongji2026.sciconf.cn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19ln07u@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 SUMMARY:天津医科大学总医院眼科GX峰会
 LOCATION:中国天津
 DESCRIPTION:天津医科大学总医院眼科GX峰会\n详情：http://meet
- ing.globalstar.org.cn/#c=19ln07u\n—— 来自《医学进行时》眼科
- 会议速查
+ ing.globalstar.org.cn/#c=19ln07u\n—— 来自《医学进行时》2027
+ 会议查询
 URL:http://meeting.globalstar.org.cn/#c=19ln07u
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bdefx@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:2027冰城民族疑难眼病交流会
 LOCATION:黑龙江哈尔滨
 DESCRIPTION:2027冰城民族疑难眼病交流会\n日期据《中国眼科
  报》2027会议汇总，待官方通知确认\n详情：http://meeting.gl
- obalstar.org.cn/#c=bdefx\n—— 来自《医学进行时》眼科会议
- 速查
+ obalstar.org.cn/#c=bdefx\n—— 来自《医学进行时》2027会议查
+ 询
 URL:http://meeting.globalstar.org.cn/#c=bdefx
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pyy8nj@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270207
 SUMMARY:GSLS 2027
@@ -64,13 +64,13 @@ DESCRIPTION:全球特殊镜片研讨会（Global Specialty Lens Symposium 2
  027）\n角膜塑形、巩膜镜等特殊接触镜与近视防控；注册
  已开放\n官网：https://clspectrum.com/news/2026/gsls-2027-registratio
  n-now-open/\n详情：http://meeting.globalstar.org.cn/#c=pyy8nj\n—— 
- 来自《医学进行时》眼科会议速查
+ 来自《医学进行时》2027会议查询
 URL:https://clspectrum.com/news/2026/gsls-2027-registration-now-open/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1xu2s83@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270307
 SUMMARY:2027年老年保健协会眼保健专业委员会年会
@@ -78,13 +78,13 @@ LOCATION:中国天津
 DESCRIPTION:2027年老年保健协会眼保健专业委员会年会\n日期
  据《中国眼科报》2027会议汇总，待官方通知确认\n详情
  ：http://meeting.globalstar.org.cn/#c=1xu2s83\n—— 来自《医学进
- 行时》眼科会议速查
+ 行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=1xu2s83
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fq7rmx@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270321
 SUMMARY:2027“光明之路•五官健康”大会、2027“强基创新·
@@ -93,13 +93,13 @@ LOCATION:中国上海
 DESCRIPTION:2027“光明之路•五官健康”大会、2027“强基创
  新·眼科专科能力建设”会议\n官网：https://FODC.sciconf.cn\n
  详情：http://meeting.globalstar.org.cn/#c=fq7rmx\n—— 来自《医
- 学进行时》眼科会议速查
+ 学进行时》2027会议查询
 URL:https://FODC.sciconf.cn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:121lg1c@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270322
 SUMMARY:APAO 2027
@@ -111,13 +111,13 @@ DESCRIPTION:第42届亚太眼科学会大会（APAO 2027）\n投稿：摘
  费后申请\n下届 APAO 2028：3月16–19日·马尼拉；APAO 2029：3
  月28日–4月1日·京都\n官网：https://2027.apaophth.org/\n详情
  ：http://meeting.globalstar.org.cn/#c=121lg1c\n—— 来自《医学进
- 行时》眼科会议速查
+ 行时》2027会议查询
 URL:https://2027.apaophth.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:121lg1c-20270225-1@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:⏰ APAO 2027 · Advance 价截止，此后 Standard 价
@@ -134,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1shp4t7@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270329
 SUMMARY:第十一届眼科学教育大会
@@ -142,13 +142,13 @@ LOCATION:中国北京 · 北京国际会议中心
 DESCRIPTION:第十一届眼科学教育大会\n投稿：征文截止2027年
  1月31日（第一轮通知）\n官网：http://www.womeneyedoctor.com.cn\
  n详情：http://meeting.globalstar.org.cn/#c=1shp4t7\n—— 来自《医
- 学进行时》眼科会议速查
+ 学进行时》2027会议查询
 URL:http://www.womeneyedoctor.com.cn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1shp4t7-20270131-0@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:⏰ 第十一届眼科学教育大会 · 征文投稿截止
@@ -165,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:871vho@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270404
 SUMMARY:VBS 2027
@@ -173,13 +173,13 @@ LOCATION:美国（拉斯维加斯或迈阿密，待确认）
 DESCRIPTION:第15届 Vit-Buckle Society 年会（VBS 2027）\n玻璃体视
  网膜手术方向；举办城市来源不一致，以官网为准\n详情
  ：http://meeting.globalstar.org.cn/#c=871vho\n—— 来自《医学进
- 行时》眼科会议速查
+ 行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=871vho
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:syekwb@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270419
 SUMMARY:JOS 2027
@@ -187,13 +187,28 @@ LOCATION:日本札幌
 DESCRIPTION:第131届日本眼科学会总会（JOS 2027）\n北海道大
  学眼科承办，会长石田晋\n官网：https://convention.jtbcom.co.j
  p/131jos/en/index.html\n详情：http://meeting.globalstar.org.cn/#c=syekw
- b\n—— 来自《医学进行时》眼科会议速查
+ b\n—— 来自《医学进行时》2027会议查询
 URL:https://convention.jtbcom.co.jp/131jos/en/index.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:m678uu@meeting.globalstar.org.cn
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:第十一届临床眼科大会暨中国非公立医疗机构协会
+ 眼科专业委员会年会
+LOCATION:中国上海
+DESCRIPTION:第十一届临床眼科大会暨中国非公立医疗机构协
+ 会眼科专业委员会年会\n据 Eye Show「2027国内外眼科会议
+ 」汇总，待官方通知确认\n详情：http://meeting.globalstar.org.
+ cn/#c=m678uu\n—— 来自《医学进行时》2027会议查询
+URL:http://meeting.globalstar.org.cn/#c=m678uu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1ocx3yr@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:第二届京津冀既泛北方眼科大会
@@ -201,13 +216,13 @@ LOCATION:中国北京
 DESCRIPTION:第二届京津冀既泛北方眼科大会\n日期据《中国
  眼科报》2027会议汇总，待官方通知确认；名称照原文录
  入\n详情：http://meeting.globalstar.org.cn/#c=1ocx3yr\n—— 来自
- 《医学进行时》眼科会议速查
+ 《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=1ocx3yr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:qbk7wv@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270507
 SUMMARY:ARVO 2027
@@ -217,39 +232,39 @@ DESCRIPTION:美国视觉与眼科研究协会年会（ARVO 2027）\n投稿
  年1月14日通知录用\nImaging in the Eye 单元摘要另有截止：20
  27年2月5日17:00（美东），以官网为准\n官网：https://www.arv
  o.org/annual-meeting\n详情：http://meeting.globalstar.org.cn/#c=qbk7wv\
- n—— 来自《医学进行时》眼科会议速查
+ n—— 来自《医学进行时》2027会议查询
 URL:https://www.arvo.org/annual-meeting
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:zagsko@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:第二十届北大眼科论坛
 LOCATION:中国北京
 DESCRIPTION:第二十届北大眼科论坛\n日期据《中国眼科报》2
  027会议汇总，待官方通知确认\n详情：http://meeting.globalsta
- r.org.cn/#c=zagsko\n—— 来自《医学进行时》眼科会议速查
+ r.org.cn/#c=zagsko\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=zagsko
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nac00b@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270531
 SUMMARY:COA 2027
 LOCATION:广东广州 · 白云国际会议中心
 DESCRIPTION:第二十一届中国医师协会眼科医师分会年会（COA
   2027）\n线下举办\n详情：http://meeting.globalstar.org.cn/#c=nac00
- b\n—— 来自《医学进行时》眼科会议速查
+ b\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=nac00b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:l7ro5k@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:第二届天津五大道国际眼科论坛暨天津医科大学总
@@ -258,13 +273,13 @@ LOCATION:中国天津
 DESCRIPTION:第二届天津五大道国际眼科论坛暨天津医科大学
  总医院第七届EYE DAY\n日期据《中国眼科报》2027会议汇总
  ，待官方通知确认\n详情：http://meeting.globalstar.org.cn/#c=l7r
- o5k\n—— 来自《医学进行时》眼科会议速查
+ o5k\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=l7ro5k
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:qbybkq@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270621
 SUMMARY:第12届国际眼科大会暨第14届国际智能医学大会眼科
@@ -273,13 +288,13 @@ LOCATION:印度尼西亚科莫多
 DESCRIPTION:第12届国际眼科大会暨第14届国际智能医学大会
  眼科大会\n日期据《中国眼科报》2027会议汇总，待官方
  通知确认，其他来源未查到\n详情：http://meeting.globalstar.o
- rg.cn/#c=qbybkq\n—— 来自《医学进行时》眼科会议速查
+ rg.cn/#c=qbybkq\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=qbybkq
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11w8lho@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:SOE 2027
@@ -287,13 +302,13 @@ LOCATION:希腊雅典 · Megaron 会议中心
 DESCRIPTION:第25届欧洲眼科学会大会（SOE 2027）\n两年一届；
  与 ISOT、EUPO 联合举办\n官网：https://soe2027.soevision.org/\n详
  情：http://meeting.globalstar.org.cn/#c=11w8lho\n—— 来自《医学
- 进行时》眼科会议速查
+ 进行时》2027会议查询
 URL:https://soe2027.soevision.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2gpxbb@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270621
 SUMMARY:BCLA 2027
@@ -302,14 +317,14 @@ DESCRIPTION:英国接触镜协会临床大会（BCLA Clinical Conference 20
  27）\nBCLA 成立50周年；接触镜、眼表与近视管理\n官网：h
  ttps://www.bcla.org.uk/Public/Public/Events/2027-Conference/BCLA-2027-Save
  -the-Date.aspx\n详情：http://meeting.globalstar.org.cn/#c=2gpxbb\n—
- — 来自《医学进行时》眼科会议速查
+ — 来自《医学进行时》2027会议查询
 URL:https://www.bcla.org.uk/Public/Public/Events/2027-Conference/BCLA-2027-
  Save-the-Date.aspx
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1s0mkhz@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270628
 SUMMARY:COS 2027
@@ -317,13 +332,13 @@ LOCATION:加拿大渥太华 · Rogers Centre
 DESCRIPTION:加拿大眼科学会年会（COS 2027）\n投稿：摘要已
  于2026年10月3日截止\n官网：https://www.cos-sco.ca/annual-meetings
  /\n详情：http://meeting.globalstar.org.cn/#c=1s0mkhz\n—— 来自《
- 医学进行时》眼科会议速查
+ 医学进行时》2027会议查询
 URL:https://www.cos-sco.ca/annual-meetings/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1xsvfmx@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270711
 SUMMARY:IOIS 2027
@@ -332,54 +347,54 @@ DESCRIPTION:第19届国际眼炎症学会大会（IOIS 2027）\n与日本
  眼炎症学会（JOIS）联合举办，同期「眼炎症 Week 2027」7
  月7–11日；葡萄膜炎方向\n官网：https://www.congre.co.jp/oiw20
  27/\n详情：http://meeting.globalstar.org.cn/#c=1xsvfmx\n—— 来自
- 《医学进行时》眼科会议速查
+ 《医学进行时》2027会议查询
 URL:https://www.congre.co.jp/oiw2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m56nx2@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:SCO-OA 2027
 LOCATION:中国天津
 DESCRIPTION:上合组织国家眼科联盟年会（SCO-OA）\n日期据《
  中国眼科报》2027会议汇总，待官方通知确认\n详情：http:
- //meeting.globalstar.org.cn/#c=m56nx2\n—— 来自《医学进行时》
- 眼科会议速查
+ //meeting.globalstar.org.cn/#c=m56nx2\n—— 来自《医学进行时》2
+ 027会议查询
 URL:http://meeting.globalstar.org.cn/#c=m56nx2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t6jmoa@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271004
 SUMMARY:DOG 2027
 LOCATION:德国柏林 · Estrel
 DESCRIPTION:德国眼科学会年会（DOG 2027）\n日期仅见单一会
  议日历，待官网确认\n详情：http://meeting.globalstar.org.cn/#c=
- t6jmoa\n—— 来自《医学进行时》眼科会议速查
+ t6jmoa\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=t6jmoa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ojumy8@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271018
 SUMMARY:第三届同仁眼科创新发展大会
 LOCATION:中国北京
 DESCRIPTION:第三届同仁眼科创新发展大会\n日期据《中国眼
  科报》2027会议汇总，待官方通知确认\n详情：http://meeting
- .globalstar.org.cn/#c=1ojumy8\n—— 来自《医学进行时》眼科会
- 议速查
+ .globalstar.org.cn/#c=1ojumy8\n—— 来自《医学进行时》2027会
+ 议查询
 URL:http://meeting.globalstar.org.cn/#c=1ojumy8
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1008iz6@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271018
 SUMMARY:世界中医药学会联合会眼科专业委员会2027学术年会
@@ -388,27 +403,27 @@ LOCATION:中国北京
 DESCRIPTION:世界中医药学会联合会眼科专业委员会2027学术
  年会暨换届改选会\n日期据《中国眼科报》2027会议汇总
  ，待官方通知确认\n详情：http://meeting.globalstar.org.cn/#c=100
- 8iz6\n—— 来自《医学进行时》眼科会议速查
+ 8iz6\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=1008iz6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1kky6mi@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271024
 SUMMARY:天津市2027年眼科学学术年会
 LOCATION:中国天津
 DESCRIPTION:天津市2027年眼科学学术年会\n日期据《中国眼科
  报》2027会议汇总，待官方通知确认\n详情：http://meeting.gl
- obalstar.org.cn/#c=1kky6mi\n—— 来自《医学进行时》眼科会议
- 速查
+ obalstar.org.cn/#c=1kky6mi\n—— 来自《医学进行时》2027会议
+ 查询
 URL:http://meeting.globalstar.org.cn/#c=1kky6mi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1wmihv@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271107
 SUMMARY:EVER 2027
@@ -416,27 +431,28 @@ LOCATION:希腊雅典
 DESCRIPTION:第30届欧洲视觉与眼科研究协会大会（EVER 2027）\
  n据《中国眼科报》汇总；另见雅典 Megaron 11月4–6日的无
  名称日历条目，待官网确认\n详情：http://meeting.globalstar.o
- rg.cn/#c=1wmihv\n—— 来自《医学进行时》眼科会议速查
+ rg.cn/#c=1wmihv\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=1wmihv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bu2tbs@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20271113
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271116
 SUMMARY:AAO 2027
 LOCATION:美国拉斯维加斯 · Venetian
 DESCRIPTION:美国眼科学会年会（AAO 2027）\nSubspecialty Day：11
- 月12–13日\n官网：https://www.aao.org/annual-meeting/past-and-future
- -meetings\n详情：http://meeting.globalstar.org.cn/#c=bu2tbs\n—— 来
- 自《医学进行时》眼科会议速查
+ 月12–13日；官网与 Eye Show 汇总均写作11月12–15日\n官网
+ ：https://www.aao.org/annual-meeting/past-and-future-meetings\n详情：h
+ ttp://meeting.globalstar.org.cn/#c=bu2tbs\n—— 来自《医学进行时
+ 》2027会议查询
 URL:https://www.aao.org/annual-meeting/past-and-future-meetings
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1g152l1@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271129
 SUMMARY:2027北京医学会眼科学分会学术会议暨第十三届同仁
@@ -445,27 +461,27 @@ LOCATION:中国北京
 DESCRIPTION:2027北京医学会眼科学分会学术会议暨第十三届
  同仁眼科新技术研讨会\n日期据《中国眼科报》2027会议
  汇总，待官方通知确认\n详情：http://meeting.globalstar.org.cn/
- #c=1g152l1\n—— 来自《医学进行时》眼科会议速查
+ #c=1g152l1\n—— 来自《医学进行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=1g152l1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13vpz7u@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271213
 SUMMARY:西湖国际眼健康学术大会
 LOCATION:浙江杭州
 DESCRIPTION:西湖国际眼健康学术大会\n日期据《中国眼科报
  》2027会议汇总，待官方通知确认\n详情：http://meeting.globa
- lstar.org.cn/#c=13vpz7u\n—— 来自《医学进行时》眼科会议速
- 查
+ lstar.org.cn/#c=13vpz7u\n—— 来自《医学进行时》2027会议查
+ 询
 URL:http://meeting.globalstar.org.cn/#c=13vpz7u
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc528h@meeting.globalstar.org.cn
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
 SUMMARY:天津医科大学总医院第十一届眼科GX峰会
@@ -473,7 +489,7 @@ LOCATION:中国天津
 DESCRIPTION:天津医科大学总医院第十一届眼科GX峰会\n日期
  据《中国眼科报》2027会议汇总，待官方通知确认\n详情
  ：http://meeting.globalstar.org.cn/#c=cc528h\n—— 来自《医学进
- 行时》眼科会议速查
+ 行时》2027会议查询
 URL:http://meeting.globalstar.org.cn/#c=cc528h
 TRANSP:TRANSPARENT
 END:VEVENT

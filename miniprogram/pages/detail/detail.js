@@ -50,10 +50,10 @@ Page({
 
   onShareAppMessage() {
     const v = this.data.v;
-    return { title: v ? (v.a || v.n) + ' · ' + v.year + '年' + v.range + ' · ' + v.p : '眼科会议速查', path: '/pages/detail/detail?k=' + encodeURIComponent(this.conf.n) };
+    return { title: v ? (v.a || v.n) + ' · ' + v.year + '年' + v.range + ' · ' + v.p : '2027会议查询', path: '/pages/detail/detail?k=' + encodeURIComponent(this.conf.n) };
   },
   onShareTimeline() {
     const v = this.data.v;
-    return { title: v ? (v.a || v.n) + ' ' + v.year + '年' + v.range : '眼科会议速查', query: 'k=' + encodeURIComponent(this.conf.n) };
+    return { title: v ? (v.a || v.n) + ' ' + v.year + '年' + v.range : '2027会议查询', query: 'k=' + encodeURIComponent(this.conf.n) };
   }
 });
