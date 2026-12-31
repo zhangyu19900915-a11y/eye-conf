@@ -11,7 +11,8 @@ const CONFS = vm.runInNewContext(grab(/var CONFS=(\[[\s\S]*?\n\]);/, 'CONFS'));
 const DIRS = vm.runInNewContext(grab(/var DIRS=(\[[\s\S]*?\n\]);/, 'DIRS'));
 const FEEDS = vm.runInNewContext(grab(/var ICS_FEEDS=(\[[\s\S]*?\]);\s*\n/, 'ICS_FEEDS'));
 const SITE = grab(/var SITE_URL="([^"]+)"/, 'SITE_URL');
-const HOST = SITE.replace(/^https?:\/\//, '');
+// Keep existing calendar event UIDs stable when the public site moves.
+const HOST = 'meeting.globalstar.org.cn';
 const STAMP = grab(/更新于 (\d{4}-\d{2}-\d{2})/, '更新于日期'); // 以页面「更新于」日期作为 DTSTAMP 和过期线，保证输出可复现
 
 function hid(s) { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(36); }

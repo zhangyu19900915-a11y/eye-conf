@@ -17,9 +17,9 @@ DTEND;VALUE=DATE:20270324
 SUMMARY:NANOS 2027
 LOCATION:美国圣迭戈 · Sheraton San Diego
 DESCRIPTION:第53届北美神经眼科学会年会（NANOS 2027）\n官网
- ：https://www.nanosweb.org/nanos-2027-san-diego/\n详情：http://meeting
- .globalstar.org.cn/#c=3fcvxn\n—— 来自《医学进行时》2027会议
- 查询
+ ：https://www.nanosweb.org/nanos-2027-san-diego/\n详情：https://zhangy
+ u19900915-a11y.github.io/eye-conf/#c=3fcvxn\n—— 来自《医学进行
+ 时》2027会议查询
 URL:https://www.nanosweb.org/nanos-2027-san-diego/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,10 +30,10 @@ DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271121
 SUMMARY:第65届日本神经眼科学会年会
 LOCATION:日本神户 · 神户国际会议场
-DESCRIPTION:第65届日本神经眼科学会年会\n详情：http://meeting
- .globalstar.org.cn/#c=1tp2slb\n—— 来自《医学进行时》2027会
- 议查询
-URL:http://meeting.globalstar.org.cn/#c=1tp2slb
+DESCRIPTION:第65届日本神经眼科学会年会\n详情：https://zhangy
+ u19900915-a11y.github.io/eye-conf/#c=1tp2slb\n—— 来自《医学进行
+ 时》2027会议查询
+URL:https://zhangyu19900915-a11y.github.io/eye-conf/#c=1tp2slb
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
